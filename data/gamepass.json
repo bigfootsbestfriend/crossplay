@@ -62,11 +62,6 @@
   },
   {
    "free": false,
-   "id": "9MX7DMHK13SC",
-   "title": "Aliens: Dark Descent"
-  },
-  {
-   "free": false,
    "id": "9NG07QJNK38J",
    "title": "Among Us"
   },
@@ -224,11 +219,6 @@
    "free": false,
    "id": "9MWXF3SRD7QN",
    "title": "BALL x PIT"
-  },
-  {
-   "free": false,
-   "id": "9NKFS43DLFFL",
-   "title": "Banishers: Ghosts of New Eden"
   },
   {
    "free": false,
@@ -812,11 +802,6 @@
   },
   {
    "free": false,
-   "id": "9NFQ1XMXDLN6",
-   "title": "DreamWorks Gabby’s Dollhouse: Ready to Party"
-  },
-  {
-   "free": false,
    "id": "9MSVVM5NS9L6",
    "title": "DREDGE"
   },
@@ -1202,11 +1187,6 @@
   },
   {
    "free": false,
-   "id": "C20WW4W29FQ1",
-   "title": "Generation Zero®"
-  },
-  {
-   "free": false,
    "id": "9PHK9D8CLQCG",
    "title": "Genesis Noir"
   },
@@ -1324,6 +1304,11 @@
    "free": false,
    "id": "BZ910SG8ML8X",
    "title": "Heavy Weapon"
+  },
+  {
+   "free": false,
+   "id": "9NMBDPRKK1XF",
+   "title": "Hela: of Mice & Magic"
   },
   {
    "free": false,
@@ -1494,11 +1479,6 @@
    "free": false,
    "id": "9NXSNQR7CM1Q",
    "title": "Kernel Hearts"
-  },
-  {
-   "free": false,
-   "id": "9MXHL3TT792F",
-   "title": "KILL IT WITH FIRE! 2"
   },
   {
    "free": true,
@@ -1769,11 +1749,6 @@
    "free": false,
    "id": "9MVNCSJ14754",
    "title": "Mouthwashing"
-  },
-  {
-   "free": false,
-   "id": "9P88K6NQW12H",
-   "title": "Moving Out 2"
   },
   {
    "free": false,
@@ -2367,11 +2342,6 @@
   },
   {
    "free": false,
-   "id": "9MT19Q3CRMQZ",
-   "title": "Star Trucker"
-  },
-  {
-   "free": false,
    "id": "C2CSDTSCBZ0C",
    "title": "STAR WARS Jedi: Fallen Order™"
   },
@@ -2647,6 +2617,11 @@
   },
   {
    "free": false,
+   "id": "9NR13RF1V2WV",
+   "title": "The Outlast Trials"
+  },
+  {
+   "free": false,
    "id": "9N072VV7MFK7",
    "title": "The Planet Crafter"
   },
@@ -2779,11 +2754,6 @@
    "free": false,
    "id": "9PC4RWP34M2D",
    "title": "Totally Accurate Battle Simulator"
-  },
-  {
-   "free": false,
-   "id": "9NZG72SH3H4W",
-   "title": "Totally Reliable Delivery Service"
   },
   {
    "free": false,
@@ -3126,7 +3096,7 @@
    "title": "Zuma's Revenge!"
   }
  ],
- "fetched": "2026-11-30",
+ "fetched": "2026-12-02",
  "pc": [
   {
    "free": false,
@@ -3192,11 +3162,6 @@
    "free": true,
    "id": "9PDC9X7BKZR3",
    "title": "Albion Online"
-  },
-  {
-   "free": false,
-   "id": "9N1M64W9XZQ7",
-   "title": "Aliens: Dark Descent (Windows)"
   },
   {
    "free": false,
@@ -3372,11 +3337,6 @@
    "free": false,
    "id": "9MWXF3SRD7QN",
    "title": "BALL x PIT"
-  },
-  {
-   "free": false,
-   "id": "9NKFS43DLFFL",
-   "title": "Banishers: Ghosts of New Eden"
   },
   {
    "free": false,
@@ -3800,11 +3760,6 @@
   },
   {
    "free": false,
-   "id": "9NFQ1XMXDLN6",
-   "title": "DreamWorks Gabby’s Dollhouse: Ready to Party"
-  },
-  {
-   "free": false,
    "id": "9MSVVM5NS9L6",
    "title": "DREDGE"
   },
@@ -4095,11 +4050,6 @@
   },
   {
    "free": false,
-   "id": "C20WW4W29FQ1",
-   "title": "Generation Zero®"
-  },
-  {
-   "free": false,
    "id": "9MWGGC7JH35B",
    "title": "Genesis Noir: Windows Edition"
   },
@@ -4197,6 +4147,11 @@
    "free": false,
    "id": "9NTM9HXNLSZX",
    "title": "Halo: The Master Chief Collection"
+  },
+  {
+   "free": false,
+   "id": "9NMBDPRKK1XF",
+   "title": "Hela: of Mice & Magic"
   },
   {
    "free": false,
@@ -4352,11 +4307,6 @@
    "free": false,
    "id": "9NXSNQR7CM1Q",
    "title": "Kernel Hearts"
-  },
-  {
-   "free": false,
-   "id": "9MXHL3TT792F",
-   "title": "KILL IT WITH FIRE! 2"
   },
   {
    "free": false,
@@ -4587,11 +4537,6 @@
    "free": false,
    "id": "9MVNCSJ14754",
    "title": "Mouthwashing"
-  },
-  {
-   "free": false,
-   "id": "9P88K6NQW12H",
-   "title": "Moving Out 2"
   },
   {
    "free": false,
@@ -5065,11 +5010,6 @@
   },
   {
    "free": false,
-   "id": "9MT19Q3CRMQZ",
-   "title": "Star Trucker"
-  },
-  {
-   "free": false,
    "id": "9P1P7DWHBDBD",
    "title": "Star Wars Outlaws"
   },
@@ -5305,6 +5245,11 @@
   },
   {
    "free": false,
+   "id": "9NR13RF1V2WV",
+   "title": "The Outlast Trials"
+  },
+  {
+   "free": false,
    "id": "9N072VV7MFK7",
    "title": "The Planet Crafter"
   },
@@ -5402,11 +5347,6 @@
    "free": false,
    "id": "9PC4RWP34M2D",
    "title": "Totally Accurate Battle Simulator"
-  },
-  {
-   "free": false,
-   "id": "9NZG72SH3H4W",
-   "title": "Totally Reliable Delivery Service"
   },
   {
    "free": false,
@@ -5647,6 +5587,11 @@
    "free": false,
    "id": "9PHFTS44F99K",
    "title": "Wolfenstein: Youngblood (PC)"
+  },
+  {
+   "free": true,
+   "id": "9MWBFDRGH1SW",
+   "title": "World of Tanks Blitz"
   },
   {
    "free": true,
