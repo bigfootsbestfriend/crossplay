@@ -579,6 +579,131 @@ def plist_words(xs):
     return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
 
 
+ACCOUNT_PATTERNS = [
+    ("Activision account", r"\bactivision\b"),
+    ("EA account", r"\bea account|\bea app|\borigin\b"),
+    ("Epic Games account", r"\bepic games account|\bepic account|\bepic friends\b"),
+    ("Microsoft / Xbox account", r"\bmicrosoft account|\bxbox account|\bxbox live\b"),
+    ("Battle.net account", r"\bbattle\.net\b"),
+    ("Larian account", r"\blarian\b"),
+    ("Ubisoft Connect account", r"\bubisoft\b"),
+    ("Bungie account", r"\bbungie\b"),
+    ("SHiFT account", r"\bshift\b"),
+    ("Riot account", r"\briot\b"),
+    ("WB Games account", r"\bwb games|\bwarner\b"),
+    ("Capcom ID", r"\bcapcom id\b"),
+    ("Embark ID", r"\bembark id\b"),
+    ("2K account", r"\b2k account\b"),
+    ("Bethesda.net account", r"\bbethesda\.net\b"),
+    ("PlayStation Network account", r"\bpsn\b|\bplaystation network\b"),
+    ("Nintendo account", r"\bnintendo account\b"),
+]
+
+
+def detect_accounts(g):
+    blob = " ".join(g.get("notes", []) + g.get("toggle", []) + g.get("progress", [])).lower()
+    found = []
+    for label, pat in ACCOUNT_PATTERNS:
+        if re.search(pat, blob):
+            found.append(label)
+    return found[:3]
+
+
+def compat_matrix(g, kind, pcn):
+    """4-tile scannable Compatibility Matrix answering the edge cases players actually hit."""
+    cg = cross_groups(g) or g["groups"]
+    all_plats = order({k for gr in cg for k in gr["platforms"] if k not in CLOUD})
+    if g["discontinued"]:
+        t1_val, t1_cls, t1_sub = "Ended", "no", "Crossplay servers or support were switched off."
+    elif g.get("verdict") == "no" or (len(all_plats) <= 1 and not g["groups"]):
+        t1_val, t1_cls, t1_sub = "None", "no", "Each platform plays in its own separate lobby."
+    elif len(g["groups"]) > 1:
+        t1_val, t1_cls = "Split pools", "partial"
+        t1_sub = f"{len(g['groups'])} separate crossplay pools; check which versions match below."
+    elif g["outside"]:
+        t1_val, t1_cls = f"{len(all_plats)} platforms + exclusions", "partial"
+        t1_sub = f"Shared pool for {len(all_plats)} platforms; {plist(g['outside'])} excluded."
+    elif any(gr["partial"] for gr in g["groups"]):
+        t1_val, t1_cls = "Partial", "partial"
+        t1_sub = f"{len(all_plats)} platforms linked, with mode or opt-in limits on some."
+    else:
+        t1_val, t1_cls = f"Full ({len(all_plats)} platforms)", "yes"
+        t1_sub = "One shared matchmaking pool across all listed platforms."
+
+    xp = g.get("crossprog")
+    if xp == "yes":
+        t2_val, t2_cls = "Yes", "yes"
+        t2_sub = (re.split(r"(?<=[.!?])\s+", g["progress"][0])[0] if g.get("progress")
+                  else "Saves and unlocks carry over when you switch platforms.")
+    elif xp == "partial":
+        t2_val, t2_cls = "Partial", "partial"
+        t2_sub = (re.split(r"(?<=[.!?])\s+", g["progress"][0])[0] if g.get("progress")
+                  else "Some progress carries over, with limits on purchases or platforms.")
+    elif xp == "no":
+        t2_val, t2_cls = "No", "no"
+        t2_sub = (re.split(r"(?<=[.!?])\s+", g["progress"][0])[0] if g.get("progress")
+                  else "Each platform keeps its own separate save file.")
+    else:
+        t2_val, t2_cls = "Not confirmed", "muted"
+        t2_sub = "No official cross-save confirmation on file yet."
+
+    stores = []
+    for gr in g["groups"]:
+        for st in gr.get("pc_stores", []):
+            if st not in stores:
+                stores.append(st)
+    accounts = detect_accounts(g)
+    if stores and accounts:
+        t3_val, t3_cls = f"{len(stores)} PC store{'s' if len(stores) > 1 else ''} + Account", "info"
+        t3_sub = f"PC: {', '.join(stores)}. Uses {', '.join(accounts)}."
+    elif stores:
+        t3_val, t3_cls = ", ".join(stores[:2]) + (" +" if len(stores) > 2 else ""), "info"
+        t3_sub = f"Confirmed PC stores: {', '.join(stores)}."
+    elif accounts:
+        t3_val, t3_cls = accounts[0], "info"
+        t3_sub = f"Crossplay friends & invites run through {', '.join(accounts)}."
+    elif "pc" in all_plats:
+        t3_val, t3_cls = "Standard PC + Console", "info"
+        t3_sub = pcn if pcn else "No special PC store lockouts listed; check in-game friend code."
+    else:
+        t3_val, t3_cls = "Console / Mobile", "info"
+        t3_sub = "Uses in-game friend list or platform invites."
+
+    blob = " ".join(g.get("notes", []) + g.get("toggle", []))
+    caveat = ""
+    for pat in (r"\bmods?\b|\bdlc\b|\branked\b|\binput\b|\bmouse\b|\bkeyboard\b|\bopt-in\b", r"\bseparate\b|\bprivate\b|\bcustom\b|\bparty\b|\binvite\b|\blobby\b"):
+        for sent in re.split(r"(?<=[.!?])\s+", blob):
+            if re.search(pat, sent, re.I):
+                caveat = sent
+                break
+        if caveat:
+            break
+    if caveat:
+        t4_val, t4_cls = "Check caveats", "partial"
+        t4_sub = caveat[:170] + ("…" if len(caveat) > 170 else "")
+    elif any(gr["partial"] for gr in g["groups"]):
+        lim = sorted({k for gr in g["groups"] for k in gr["partial"]})
+        t4_val, t4_cls = "Partial platforms", "partial"
+        t4_sub = f"Limits apply on {plist(lim)}. Check mode rules before buying."
+    elif "pc" in all_plats:
+        t4_val, t4_cls = "Matchmaking & mods", "muted"
+        t4_sub = "No mode restrictions listed. PC mods generally disable or split console crossplay."
+    else:
+        t4_val, t4_cls = "No known limits", "yes"
+        t4_sub = "No mode or DLC crossplay restrictions reported."
+
+    tiles = [
+        ("Crossplay pool", t1_val, t1_cls, t1_sub),
+        ("Cross-progression", t2_val, t2_cls, t2_sub),
+        ("PC stores & accounts", t3_val, t3_cls, t3_sub),
+        ("Limits, modes & mods", t4_val, t4_cls, t4_sub),
+    ]
+    return '<section class="matrix-sec"><h2>Compatibility at a glance</h2><div class="matrix">' + "".join(
+        f'<div class="mcard m-{cls}"><span class="mcard-k">{e(k)}</span><strong class="mcard-v">{e(v)}</strong><p class="small">{e(sub)}</p></div>'
+        for k, v, cls, sub in tiles
+    ) + '</div></section>'
+
+
 def game_page(g, games):
     t = g["title"]
     kind, word, summary = verdict(g)
@@ -624,6 +749,9 @@ def game_page(g, games):
                             "names": {k: PLATFORMS[k][1] for k in CURRENT if k != "linux"},
                             "finder": url("/who-can-i-play-with/")}, separators=(",", ":"))
         mine = f'''<div class="mine" data-mine='{e(mdata)}' hidden></div>'''
+    pulse = ""
+    if config.API_URL and not g["discontinued"]:
+        pulse = f'<div class="pulse" data-pulse data-slug="{e(g["slug"])}" data-api="{e(config.API_URL)}"><span class="pulse-dot"></span><span data-pulse-text>Live player check: loading current patch status…</span><a href="#community" class="pulse-link">Report / tips</a></div>'
     parts.append(f"""
 <section class="answer v-{kind}">
   <div class="answer-cover">{cover(g)}</div>
@@ -631,6 +759,7 @@ def game_page(g, games):
     <p class="kicker">Is {e(t)} cross-platform?</p>
     <h1>{e(t)} crossplay</h1>
     <p class="verdict"><span class="badge v-{kind}">{e(word)}</span> {e(summary)}</p>
+    {pulse}
     {"".join(f'<p>{e(x)}</p>' for x in extra)}
     {xprog}
     {mine}
@@ -639,6 +768,7 @@ def game_page(g, games):
     {f' · Details last changed {nice_date(g["history"]["changed"])}' if g["history"].get("changed") and g["history"]["changed"] != g["history"].get("first_seen") else ''}</p>
   </div>
 </section>""")
+    parts.append(compat_matrix(g, kind, pcn))
 
     # Groups
     rows = []
@@ -690,16 +820,34 @@ def game_page(g, games):
             pairs.append((a, b, together(g, a, b)))
     if len(avail) >= 2 and not g["discontinued"] and not g.get("verdict"):
         opts = "".join(f'<option value="{k}">{e(PLATFORMS[k][0])}</option>' for k in avail)
-        data = json.dumps({"groups": [{"p": gr["platforms"], "x": gr["partial"]} for gr in g["groups"]],
-                           "names": {k: PLATFORMS[k][0] for k in avail}, "title": t})
+        pc_stores = []
+        for gr in g["groups"]:
+            for st in gr.get("pc_stores", []):
+                if st not in pc_stores:
+                    pc_stores.append(st)
+        data = json.dumps({
+            "groups": [{"p": gr["platforms"], "x": gr["partial"], "s": gr.get("pc_stores", [])} for gr in g["groups"]],
+            "names": {k: PLATFORMS[k][0] for k in avail},
+            "title": t,
+            "pcStores": pc_stores,
+            "crossprog": g.get("crossprog") or "",
+            "accounts": detect_accounts(g),
+            "toggle": g["toggle"][0] if g.get("toggle") else "",
+            "note": g["notes"][0] if g.get("notes") else "",
+            "fixUrl": url("/guides/crossplay-not-working/"),
+        })
         parts.append(f"""
 <section class="checker" data-checker='{e(data)}'>
-  <h2>Check your two platforms</h2>
+  <div class="checker-head">
+    <h2>How to add friends &amp; play together</h2>
+    <p class="small">Pick your platform and your friend's platform for the exact verdict and setup steps.</p>
+  </div>
   <div class="checker-row">
     <label>I play on <select data-a>{opts}</select></label>
-    <label>my friend plays on <select data-b>{opts}</select></label>
+    <label>My friend plays on <select data-b>{opts}</select></label>
   </div>
-  <p class="checker-out" data-out aria-live="polite"></p>
+  <div class="checker-out" data-out aria-live="polite"></div>
+  <ol class="checker-steps" data-steps></ol>
 </section>""")
         word_for = {"yes": "Yes", "partial": "Partly", "no": "No"}
         faq = [(a, b, r) for a, b, r in pairs if r != "na"]
@@ -921,24 +1069,31 @@ def list_table(games, show=None):
 
 
 def together_tool(heading="h2"):
-    """Group finder: everyone picks their platform, the page lists games that put all of them in one lobby."""
+    """Interactive Squad Finder: tap every platform in your squad to see games that put all of you in one lobby."""
     plats = [k for k in CURRENT if k != "linux"]
-    opts = "".join(f'<option value="{k}">{e(PLATFORMS[k][1])}</option>' for k in plats)
+    plat_btns = "".join(
+        f'<button type="button" class="sq-chip p-{k}" data-sq="{k}" aria-pressed="false">{e(PLATFORMS[k][1])}</button>'
+        for k in plats
+    )
     genres = "".join(f'<option value="{k}">{e(v[0])}</option>' for k, v in GENRES.items())
-    return f"""<section class="together" data-together data-src="{url('/static/together.json')}">
-  {f"<{heading}>Who can I play with?</{heading}>" if heading else ""}
-  <p class="small">Pick everyone's platform. We'll list the games that put all of you in the same lobby.</p>
-  <div class="people" data-people data-opts='{e(opts)}'></div>
+    return f"""<section class="together" id="squad-finder" data-together data-src="{url('/static/together.json')}">
+  <div class="together-head">
+    <div>
+      {f"<{heading}>Can our squad play together?</{heading}>" if heading else ""}
+      <p class="small">Tap every platform in your group. We'll show games that put all of you in the same lobby.</p>
+    </div>
+    <button type="button" class="btn ghost share-sq" data-share-group>Copy squad link</button>
+  </div>
+  <div class="sq-chips" data-sq-chips role="group" aria-label="Squad platforms">{plat_btns}</div>
   <div class="together-controls">
-    <button type="button" class="btn ghost" data-add>+ Add a friend</button>
-    <button type="button" class="btn ghost" data-share-group>Share this group</button>
-    <label>Genre <select data-genre><option value="">Any</option>{genres}</select></label>
-    <label class="check"><input type="checkbox" data-checked> Only games we've checked</label>
+    <label>Genre <select data-genre><option value="">Any genre</option>{genres}</select></label>
     <label class="check"><input type="checkbox" data-free> Free to play</label>
+    <label class="check"><input type="checkbox" data-xprog> Cross-progression</label>
+    <label class="check"><input type="checkbox" data-checked> Hand-checked only</label>
   </div>
   <p class="together-count" data-count aria-live="polite"></p>
-  <ul class="together-list" data-list></ul>
-  <button type="button" class="btn ghost" data-more hidden>Show more</button>
+  <div class="together-grid" data-list></div>
+  <button type="button" class="btn ghost" data-more hidden>Show more games</button>
 </section>"""
 
 
@@ -1195,7 +1350,8 @@ unless you ask.</p>
         groups = [x for x in groups if x]
         if not groups:
             continue
-        tg.append({"t": g["title"], "s": g["slug"], "c": 1 if g.get("audited") else 0, "f": 1 if g.get("f2p") else 0, "h": g["hubs"], "g": groups,
+        tg.append({"t": g["title"], "s": g["slug"], "c": 1 if g.get("audited") else 0, "f": 1 if g.get("f2p") else 0,
+                   "xp": g.get("crossprog") or "", "img": g.get("cover") or "", "h": g["hubs"], "g": groups,
                    "q": sorted({k for gr in g["groups"] for k in gr["partial"]})})
     together_json = json.dumps({"base": url("/games/"), "games": tg}, separators=(",", ":"))
     pages["/who-can-i-play-with/"] = page(
@@ -1255,38 +1411,45 @@ the game's page.</p></section>
             pages[f"/best/{slug}/"] = best_page(f"/best/{slug}/", title, h1, intro, best_games,
                                                 [("Home", "/"), (h1, f"/best/{slug}/")])
             best_links.append(f'<a class="pill" href="{url("/best/" + slug + "/")}">{e(h1[4:].capitalize())}</a>')
-    pages["/"] = page("/", f"{config.SITE_NAME}: Is It Cross-Platform? Crossplay Checker for {len(current)} Games",
-                      f"Check if a game has crossplay between PS5, Xbox, Switch, PC and mobile. "
-                      f"{len(current)} games, checked daily, with sources.",
+    pages["/"] = page("/", f"{config.SITE_NAME}: Find Games Your Whole Squad Can Play Together ({len(current)} Games)",
+                      f"Check if a game has crossplay between PS5, Xbox, Switch 2, PC and mobile. "
+                      f"Filter {len(current)} games by your exact squad, checked daily with official sources.",
                       f"""
-<section class="hero">
-  <h1>Can you play together?</h1>
-  <p class="lede">Check crossplay for {len(current)} games across PlayStation, Xbox, Switch, PC and mobile, with the
-  sources, checked every day.</p>
-  <form class="search big" role="search" onsubmit="return false">
-    <input type="search" placeholder="Type a game, e.g. Fortnite" aria-label="Search games" autocomplete="off" data-search autofocus>
-    <div class="results" data-results hidden></div>
-  </form>
-  <div class="pairpick" data-pairs='{pairs_json}' data-base="{url('/crossplay/')}">
-    <span>Or show games for</span>
-    <select data-fa aria-label="First platform">{opts}</select>
-    <span>+</span>
-    <select data-fb aria-label="Second platform">{opts.replace('value="playstation"', 'value="playstation" selected')}</select>
-    <a class="btn" data-go href="{url('/crossplay/pc-and-playstation/')}">Show games</a>
+<section class="hero-shell">
+  <div class="hero">
+    <p class="hero-eyebrow"><span class="live-dot"></span>{len(current):,} games tracked · Updated {nice_date(fetched)}</p>
+    <h1>Pick your squad's platforms. Play tonight.</h1>
+    <p class="lede">Stop guessing which games put PS5, Xbox, Switch 2, PC and mobile in the same lobby. Search any title or match your whole group below.</p>
+    <form class="search big" role="search" onsubmit="return false">
+      <input type="search" placeholder="Search a game (e.g. Baldur's Gate 3, Helldivers 2, Fortnite)" aria-label="Search games" autocomplete="off" data-search autofocus>
+      <div class="results" data-results hidden></div>
+    </form>
+    <div class="quick-combos" aria-label="Popular squad presets">
+      <span>Quick squad checks:</span>
+      <a class="qpill" href="#squad-finder" data-preset="ps5,pc">PS5 + PC</a>
+      <a class="qpill" href="#squad-finder" data-preset="ps5,xseries">PS5 + Xbox</a>
+      <a class="qpill" href="#squad-finder" data-preset="pc,switch2">PC + Switch 2</a>
+      <a class="qpill" href="#squad-finder" data-preset="ps5,xseries,pc,switch">All 4 consoles + PC</a>
+      <a class="qpill" href="{url('/best/free-crossplay-games/')}">Free to play</a>
+    </div>
   </div>
 </section>
 {together_tool()}
-<section><h2>Popular crossplay games</h2>{grid(popular)}</section>
-<section><h2>Works on PC, PlayStation, Xbox <em>and</em> Switch</h2>
-<p>The full house: these games put every major platform in the same lobby.</p>{grid(full[:8])}
-<p><a href="{url('/crossplay/playstation-and-switch/')}">More PlayStation + Switch games →</a></p></section>
-<section><h2>Browse</h2>{"<nav class=pills>" + "".join(best_links) + "</nav>" if best_links else ""}<div class="plats">{pc}</div><nav class="pills" style="margin-top:1rem">{gl}</nav></section>
-{"<section><h2>Recently changed</h2><ul class='log'>" + "".join(f'<li><time>{nice_date(x["date"])}</time> <a href="{url("/games/" + slug_by_title[x["title"]] + "/")}">{e(x["title"])}</a>: {e(x["what"])}</li>' for x in recent) + "</ul></section>" if recent else ""}
+<section>
+  <div class="sec-head"><h2>Most-checked crossplay games</h2><a href="{url('/games/')}">Browse all {len(current):,} →</a></div>
+  {grid(popular)}
+</section>
+<section>
+  <div class="sec-head"><h2>Works on PC, PlayStation, Xbox <em>and</em> Switch</h2><a href="{url('/crossplay/playstation-and-switch/')}">See all →</a></div>
+  <p class="small" style="margin:-.3rem 0 1rem">The full house: every major platform in one shared lobby.</p>
+  {grid(full[:8])}
+</section>
+<section><h2>Browse by platform or genre</h2>{"<nav class=pills style='margin-bottom:1rem'>" + "".join(best_links) + "</nav>" if best_links else ""}<div class="plats">{pc}</div><nav class="pills" style="margin-top:1rem">{gl}</nav></section>
+{"<section><div class='sec-head'><h2>Recently changed</h2><a href='" + url('/updates/') + "'>Full changelog →</a></div><ul class='log'>" + "".join(f'<li><time>{nice_date(x["date"])}</time> <a href="{url("/games/" + slug_by_title[x["title"]] + "/")}">{e(x["title"])}</a>: {e(x["what"])}</li>' for x in recent) + "</ul></section>" if recent else ""}
 {signup_box("home")}
-<section class="how"><h2>How this works</h2><p>We research the most-played games from publishers' own announcements,
-and every night we re-read the community-maintained crossplay list, match each game to its official details and
-rebuild these pages. Each game page links the announcements and
-patch notes behind it. <a href="{url('/about/')}">More on how we check →</a></p></section>""",
+<section class="how"><h2>How we verify every game</h2><p>We check top games directly against publisher patch notes and official support docs,
+and rebuild every night from the community-maintained crossplay list and IGDB. Every game page links its primary sources so you can trust it before buying.
+<a href="{url('/about/')}">More on how we check →</a></p></section>""",
                       [{"@context": "https://schema.org", "@type": "WebSite", "name": config.SITE_NAME,
                         "url": abs_url("/")}])
 
@@ -1306,7 +1469,24 @@ patch notes behind it. <a href="{url('/about/')}">More on how we check →</a></
     urls = [p for p in pages if not p.endswith(".html") and p not in NOINDEX]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{abs_url(p)}</loc></url>\n" for p in sorted(urls)) + "</urlset>\n")
-    robots = "User-agent: *\n" + ("Allow: /\n" if config.INDEXABLE else "Disallow: /\n") + f"Sitemap: {abs_url('/sitemap.xml')}\n"
+    if config.INDEXABLE:
+        ai_blocks = [
+            "GPTBot", "Google-Extended", "CCBot", "Bytespider",
+            "Meta-ExternalAgent", "Amazonbot", "Applebot-Extended",
+            "anthropic-ai", "FacebookBot",
+        ]
+        robots = (
+            "# Search and citation crawlers welcome; pure AI model-training scrapers blocked.\n"
+            + "".join(f"User-agent: {ua}\nDisallow: /\n\n" for ua in ai_blocks)
+            + "User-agent: Googlebot\nAllow: /\n\n"
+            + "User-agent: Bingbot\nAllow: /\n\n"
+            + "User-agent: OAI-SearchBot\nAllow: /\n\n"
+            + "User-agent: PerplexityBot\nAllow: /\n\n"
+            + "User-agent: *\nAllow: /\n\n"
+            + f"Sitemap: {abs_url('/sitemap.xml')}\n"
+        )
+    else:
+        robots = f"User-agent: *\nDisallow: /\nSitemap: {abs_url('/sitemap.xml')}\n"
     (OUT / "robots.txt").write_text(robots)
     (OUT / "newsletter.json").write_text(NEWSLETTER_JSON)
     if config.INDEXNOW_KEY:

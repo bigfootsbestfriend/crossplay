@@ -23,61 +23,106 @@
     chips.forEach(c => c.addEventListener("click", () => { plat = c.dataset.p; chips.forEach(x => x.classList.toggle("on", x === c)); apply(); }));
   });
 
-  // Group finder ("Who can I play with?"): a game matches when one of its crossplay groups holds every
-  // platform picked. Data loads on first use.
+  // Interactive Squad Finder ("Can our squad play together?"): tap platforms, filter by genre/free/cross-save/checked,
+  // render visual game cards, and share the exact squad link.
   document.querySelectorAll("[data-together]").forEach(box => {
-    const people = box.querySelector("[data-people]"), list = box.querySelector("[data-list]");
-    const count = box.querySelector("[data-count]"), more = box.querySelector("[data-more]");
-    const genre = box.querySelector("[data-genre]"), onlyChecked = box.querySelector("[data-checked]"), free = box.querySelector("[data-free]");
-    const opts = people.dataset.opts, names = ["You", "Friend 1", "Friend 2", "Friend 3", "Friend 4", "Friend 5"];
-    let data = null, shown = 24, picks;
-    try { picks = JSON.parse(localStorage.getItem("together") || "null"); } catch (e) { picks = null; }
-    const shared = new URLSearchParams(location.search).get("p");
-    if (shared) picks = shared.split(",").filter(k => opts.includes(`value="${k}"`)).slice(0, names.length);
-    if (Array.isArray(picks) && picks.length === 1) picks.push(picks[0]);
-    if (!Array.isArray(picks) || picks.length < 2) picks = ["ps5", "pc"];
+    const chipsWrap = box.querySelector("[data-sq-chips]");
+    if (!chipsWrap) return;
+    const chips = [...chipsWrap.querySelectorAll("[data-sq]")];
+    const list = box.querySelector("[data-list]"), count = box.querySelector("[data-count]"), more = box.querySelector("[data-more]");
+    const genre = box.querySelector("[data-genre]"), onlyChecked = box.querySelector("[data-checked]"), free = box.querySelector("[data-free]"), xprog = box.querySelector("[data-xprog]");
     const label = {};
-    people.insertAdjacentHTML("beforeend", "<select hidden>" + opts + "</select>");
-    people.lastChild.querySelectorAll("option").forEach(o => label[o.value] = o.textContent);
-    people.lastChild.remove();
+    chips.forEach(b => { label[b.dataset.sq] = b.textContent.trim(); });
+    const valid = k => Object.prototype.hasOwnProperty.call(label, k);
+    let data = null, shown = 12, picks;
+    const sp = new URLSearchParams(location.search);
+    try { picks = JSON.parse(localStorage.getItem("together") || "null"); } catch (e) { picks = null; }
+    if (sp.get("p")) picks = sp.get("p").split(",").filter(valid);
+    if (sp.get("g") && genre) genre.value = sp.get("g");
+    if (sp.get("f") === "1" && free) free.checked = true;
+    if (sp.get("xp") === "1" && xprog) xprog.checked = true;
+    if (sp.get("c") === "1" && onlyChecked) onlyChecked.checked = true;
+    picks = [...new Set((Array.isArray(picks) ? picks : []).filter(valid))];
+    if (picks.length < 2) picks = ["ps5", "pc"];
     const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-    const drawPeople = () => {
-      people.innerHTML = picks.map((p, i) => `<div class="person"><label for="tp-${i}">${names[i]}</label>
-        <select id="tp-${i}" data-i="${i}">${opts}</select>${i > 1 ? `<button type="button" class="x" data-rm="${i}" aria-label="Remove ${names[i]}">×</button>` : ""}</div>`).join("");
-      people.querySelectorAll("select").forEach(s => s.value = picks[+s.dataset.i]);
-      box.querySelector("[data-add]").hidden = picks.length >= names.length;
-    };
+    const syncChips = () => chips.forEach(b => b.setAttribute("aria-pressed", picks.includes(b.dataset.sq) ? "true" : "false"));
     const run = async () => {
+      syncChips();
       try { localStorage.setItem("together", JSON.stringify(picks)); } catch (e) {}
-      if (!data) { count.textContent = "Loading games…"; data = await fetch(box.dataset.src).then(r => r.json()); }
+      if (!data) { count.textContent = "Loading squad matches…"; data = await fetch(box.dataset.src).then(r => r.json()); }
       const need = [...new Set(picks)];
-      if (need.length < 2) { count.textContent = `Everyone's on ${label[need[0]]}, so any online multiplayer game works. Pick different platforms to check crossplay.`; list.innerHTML = ""; more.hidden = true; return; }
-      const g = genre.value, oc = onlyChecked.checked, fr = free.checked;
-      const hits = data.games.filter(x => (!g || x.h.includes(g)) && (!oc || x.c) && (!fr || x.f) && x.g.some(gr => need.every(k => gr.includes(k) || (k === "switch2" && gr.includes("switch")))));
+      if (need.length === 0) {
+        count.textContent = "Tap at least two platforms above to see games your squad can play together.";
+        list.innerHTML = ""; more.hidden = true; return;
+      }
+      if (need.length === 1) {
+        count.textContent = `Everyone's on ${label[need[0]]}. Tap a second platform to filter for crossplay games.`;
+        list.innerHTML = ""; more.hidden = true; return;
+      }
+      const g = genre ? genre.value : "", oc = onlyChecked && onlyChecked.checked, fr = free && free.checked, xp = xprog && xprog.checked;
+      const hits = data.games.filter(x =>
+        (!g || x.h.includes(g)) && (!oc || x.c) && (!fr || x.f) && (!xp || x.xp === "yes" || x.xp === "partial") &&
+        x.g.some(gr => need.every(k => gr.includes(k) || (k === "switch2" && gr.includes("switch"))))
+      );
       hits.sort((a, b) => b.c - a.c);
-      count.textContent = hits.length ? `${hits.length} game${hits.length === 1 ? "" : "s"} let ${need.map(k => label[k]).join(" + ")} play together` : `No games we know of put ${need.map(k => label[k]).join(" + ")} in one lobby${g || oc || fr ? " with these filters" : ""}.`;
-      list.innerHTML = hits.slice(0, shown).map(x => `<li><a href="${data.base}${x.s}/">${esc(x.t)}</a>` +
-        (x.c ? ' <span class="tag v-yes">Checked</span>' : "") + (x.f ? ' <span class="tag">Free</span>' : "") +
-        (need.some(k => x.q.includes(k)) ? ' <span class="tag v-partial">With limits</span>' : "") + "</li>").join("");
+      count.textContent = hits.length
+        ? `${hits.length} game${hits.length === 1 ? "" : "s"} put ${need.map(k => label[k]).join(" + ")} in the same lobby`
+        : `No games on file put ${need.map(k => label[k]).join(" + ")} in one lobby${g || oc || fr || xp ? " with these filters" : ""}.`;
+      const take = hits.length > shown ? shown : hits.length;
+      list.innerHTML = hits.slice(0, take).map(x => {
+        const img = x.img
+          ? `<img class="sq-cover" src="https://images.igdb.com/igdb/image/upload/t_cover_small/${x.img}.jpg" width="54" height="72" alt="" loading="lazy">`
+          : `<div class="sq-cover cover-blank">${esc(x.t.slice(0, 2).toUpperCase())}</div>`;
+        const tags = [
+          x.c ? '<span class="tag v-yes">Checked</span>' : "",
+          x.f ? '<span class="tag">Free</span>' : "",
+          x.xp === "yes" ? '<span class="tag x-yes">Cross-save</span>' : "",
+          need.some(k => x.q.includes(k)) ? '<span class="tag v-split">Limits</span>' : "",
+        ].filter(Boolean).join("");
+        return `<a class="sq-card" href="${data.base}${x.s}/">${img}<div class="sq-body"><span class="sq-title">${esc(x.t)}</span><div class="sq-tags">${tags || '<span class="small">View details →</span>'}</div></div></a>`;
+      }).join("");
       more.hidden = hits.length <= shown;
     };
-    people.addEventListener("change", e => { if (e.target.dataset.i) { picks[+e.target.dataset.i] = e.target.value; shown = 24; run(); } });
-    people.addEventListener("click", e => { if (e.target.dataset.rm) { picks.splice(+e.target.dataset.rm, 1); drawPeople(); run(); } });
-    box.querySelector("[data-add]").addEventListener("click", () => { picks.push(picks[picks.length - 1]); drawPeople(); people.querySelector(`[data-i="${picks.length - 1}"]`).focus(); run(); });
-    genre.addEventListener("change", () => { shown = 24; run(); });
-    onlyChecked.addEventListener("change", () => { shown = 24; run(); });
-    free.addEventListener("change", () => { shown = 24; run(); });
-    more.addEventListener("click", () => { shown += 48; run(); });
+    chipsWrap.addEventListener("click", ev => {
+      const b = ev.target.closest("[data-sq]");
+      if (!b) return;
+      const k = b.dataset.sq;
+      picks = picks.includes(k) ? picks.filter(x => x !== k) : [...picks, k];
+      shown = 12; run();
+    });
+    if (genre) genre.addEventListener("change", () => { shown = 12; run(); });
+    if (onlyChecked) onlyChecked.addEventListener("change", () => { shown = 12; run(); });
+    if (free) free.addEventListener("change", () => { shown = 12; run(); });
+    if (xprog) xprog.addEventListener("change", () => { shown = 12; run(); });
+    more.addEventListener("click", () => { shown += 16; run(); });
+    document.querySelectorAll("[data-preset]").forEach(link => {
+      link.addEventListener("click", ev => {
+        ev.preventDefault();
+        picks = link.dataset.preset.split(",").filter(valid);
+        shown = 12; run();
+        box.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
     const shareBtn = box.querySelector("[data-share-group]");
     if (shareBtn) shareBtn.addEventListener("click", async () => {
-      const link = location.origin + location.pathname + "?p=" + picks.join(",");
-      const text = `Games we can all play together (${[...new Set(picks)].map(k => label[k]).join(" + ")})`;
+      const q = new URLSearchParams();
+      if (picks.length) q.set("p", picks.join(","));
+      if (genre && genre.value) q.set("g", genre.value);
+      if (free && free.checked) q.set("f", "1");
+      if (xprog && xprog.checked) q.set("xp", "1");
+      if (onlyChecked && onlyChecked.checked) q.set("c", "1");
+      const link = location.origin + location.pathname + "?" + q.toString() + "#squad-finder";
+      const text = `Games our squad can play together (${picks.map(k => label[k]).join(" + ")})`;
       try {
         if (navigator.share) await navigator.share({ title: text, url: link });
-        else { await navigator.clipboard.writeText(link); shareBtn.textContent = "Link copied!"; setTimeout(() => shareBtn.textContent = "Share this group", 2500); }
+        else {
+          await navigator.clipboard.writeText(link);
+          shareBtn.textContent = "Squad link copied!";
+          setTimeout(() => shareBtn.textContent = "Copy squad link", 2400);
+        }
       } catch (e) { /* share sheet closed */ }
     });
-    drawPeople(); run();
+    run();
   });
 
   // Contact: the address is stored reversed as char codes and only assembled here, so it never appears
@@ -128,21 +173,86 @@
     document.addEventListener("click", ev => { if (!input.parentElement.contains(ev.target)) box.hidden = true; });
   });
 
-  // Game page: "I play on X, my friend plays on Y".
+  // Game page: "How to add friends & play together" (2-dropdown setup picker).
   document.querySelectorAll("[data-checker]").forEach(el => {
     const d = JSON.parse(el.dataset.checker);
-    const a = el.querySelector("[data-a]"), b = el.querySelector("[data-b]"), out = el.querySelector("[data-out]");
+    const a = el.querySelector("[data-a]"), b = el.querySelector("[data-b]");
+    const out = el.querySelector("[data-out]"), stepsEl = el.querySelector("[data-steps]");
+    const esc = s => String(s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
     if (b.options.length > 1) b.selectedIndex = 1;
     const run = () => {
       const x = a.value, y = b.value, nx = d.names[x], ny = d.names[y];
-      if (x === y) { out.innerHTML = `<span class="yes">Yes</span>: you're both on ${nx}.`; return; }
-      const g = d.groups.find(g => g.p.includes(x) && g.p.includes(y));
-      if (!g) out.innerHTML = `<span class="no">No.</span> ${nx} and ${ny} players can't play ${d.title} together.`;
-      else if (g.x.includes(x) || g.x.includes(y)) out.innerHTML = `<span class="partial">Partly.</span> ${nx} and ${ny} can play together, with some limits.`;
-      else out.innerHTML = `<span class="yes">Yes!</span> ${nx} and ${ny} players can play ${d.title} together.`;
+      const steps = [];
+      if (x === y) {
+        out.innerHTML = `<span class="yes">Yes!</span> You're both on ${esc(nx)}.`;
+        steps.push(`Add each other directly on your ${esc(nx)} friends list and join the same party.`);
+        if (x === "pc" && d.pcStores && d.pcStores.length) {
+          steps.push(`On PC, confirmed crossplay stores include ${esc(d.pcStores.join(", "))}.`);
+        }
+      } else {
+        const g = d.groups.find(g => g.p.includes(x) && g.p.includes(y));
+        if (!g) {
+          out.innerHTML = `<span class="no">No.</span> ${esc(nx)} and ${esc(ny)} players can't play ${esc(d.title)} together.`;
+          steps.push(`${esc(nx)} and ${esc(ny)} are in separate matchmaking pools in ${esc(d.title)}.`);
+          if (d.note) steps.push(esc(d.note));
+          steps.push(`Want a game that puts ${esc(nx)} and ${esc(ny)} in the same lobby? Try the <a href="${root}who-can-i-play-with/?p=${encodeURIComponent(x + "," + y)}">Squad Finder</a>.`);
+        } else {
+          const partial = g.x.includes(x) || g.x.includes(y);
+          out.innerHTML = partial
+            ? `<span class="partial">Partly.</span> ${esc(nx)} and ${esc(ny)} can play ${esc(d.title)} together, with limits.`
+            : `<span class="yes">Yes!</span> ${esc(nx)} and ${esc(ny)} players can play ${esc(d.title)} together.`;
+          const stores = (g.s && g.s.length) ? g.s : (d.pcStores || []);
+          if ((x === "pc" || y === "pc") && stores.length) {
+            steps.push(`<strong>Check the PC store:</strong> Confirmed PC crossplay covers ${esc(stores.join(", "))}.`);
+          }
+          if (d.accounts && d.accounts.length) {
+            steps.push(`<strong>Link &amp; add friends:</strong> Both players should link their ${esc(d.accounts.join(" / "))} and send an in-game friend invite.`);
+          } else {
+            steps.push(`<strong>Add in-game:</strong> Open the in-game Social / Friends menu and add each other by in-game ID or lobby code (console platform lists won't see ${esc(nx)} ↔ ${esc(ny)}).`);
+          }
+          if (d.toggle) {
+            steps.push(`<strong>Enable crossplay:</strong> ${esc(d.toggle)}`);
+          } else {
+            steps.push(`<strong>Verify console settings:</strong> Make sure crossplay is enabled in-game and not blocked at the console privacy level. <a href="${esc(d.fixUrl)}">Troubleshooting guide →</a>`);
+          }
+          if (d.crossprog === "yes") {
+            steps.push(`<strong>Cross-save bonus:</strong> Progress carries over if either of you switches between ${esc(nx)} and ${esc(ny)}.`);
+          } else if (d.crossprog === "no") {
+            steps.push(`<strong>Note on saves:</strong> Cross-progression is not supported, so saves stay on each platform.`);
+          }
+        }
+      }
+      if (stepsEl) stepsEl.innerHTML = steps.map(s => `<li>${s}</li>`).join("");
     };
     a.addEventListener("change", run); b.addEventListener("change", run); run();
   });
+
+  // Live Community Patch Pulse in the game page hero (.answer).
+  (() => {
+    const pulse = document.querySelector("[data-pulse]");
+    if (!pulse) return;
+    const text = pulse.querySelector("[data-pulse-text]");
+    const api = pulse.dataset.api, slug = pulse.dataset.slug;
+    if (!api || !slug) return;
+    const key = api + "/api/game/" + slug;
+    window.__cgGameApi = window.__cgGameApi || {};
+    const p = window.__cgGameApi[key] || (window.__cgGameApi[key] = fetch(key).then(r => r.json()));
+    p.then(x => {
+      const v = x && x.votes ? x.votes : { yes: 0, no: 0 };
+      const tot = (v.yes || 0) + (v.no || 0);
+      if (tot >= 1) {
+        const pct = Math.round((v.yes / tot) * 100);
+        pulse.classList.add(pct >= 70 ? "pulse-good" : pct >= 40 ? "pulse-warn" : "pulse-bad");
+        text.innerHTML = `<strong>${pct}% working</strong> (${v.yes} of ${tot} player report${tot === 1 ? "" : "s"} on current patch)`;
+      } else {
+        pulse.classList.add("pulse-idle");
+        text.textContent = "Live player pulse: no reports yet on this patch — played recently?";
+      }
+    }).catch(() => {
+      pulse.classList.add("pulse-idle");
+      text.textContent = "Played recently? Share if crossplay works on the current patch.";
+    });
+  })();
 
   // Home: pick two platform families.
   document.querySelectorAll("[data-pairs]").forEach(el => {

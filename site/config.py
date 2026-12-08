@@ -2,9 +2,9 @@
 import os
 
 SITE_NAME = "Crossplay Guide"
-LOGO_KICKER = "Can we play?"   # small mono line above the wordmark
+LOGO_KICKER = "Squad checker"   # small mono line above the wordmark
 LOGO_WORD = "Crossplay"
-TAGLINE = "Can you play together? Crossplay checks for every platform."
+TAGLINE = "Find games your whole squad can play together. Verified daily across PS5, Xbox, Switch 2, PC and mobile."
 
 # Leave DOMAIN empty for the GitHub Pages preview. Once a domain is bought and pointed at
 # GitHub Pages, set it (e.g. "crossplayguide.com"): links drop the /crossplay prefix and a
