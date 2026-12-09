@@ -3121,7 +3121,7 @@
    "title": "Zuma's Revenge!"
   }
  ],
- "fetched": "2026-12-08",
+ "fetched": "2026-12-09",
  "pc": [
   {
    "free": false,
@@ -5342,6 +5342,11 @@
    "free": false,
    "id": "9NQV7C0G1040",
    "title": "theHunter: Call of the Wild™"
+  },
+  {
+   "free": false,
+   "id": "9P3K1NZWSGFS",
+   "title": "There are No Ghosts at the Grand (Game Preview)"
   },
   {
    "free": false,
