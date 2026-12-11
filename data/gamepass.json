@@ -327,6 +327,21 @@
   },
   {
    "free": false,
+   "id": "BP8T903FZL2X",
+   "title": "BioShock 2: Legacy Edition"
+  },
+  {
+   "free": false,
+   "id": "BTC8BR7V276X",
+   "title": "BioShock Infinite: Legacy Edition"
+  },
+  {
+   "free": false,
+   "id": "BNCBCS5RJWH7",
+   "title": "BioShock: Legacy Edition"
+  },
+  {
+   "free": false,
    "id": "9NTXGKBW2HSM",
    "title": "Black Jacket"
   },
@@ -2227,6 +2242,11 @@
   },
   {
    "free": false,
+   "id": "9NJ383M4K6ZL",
+   "title": "Schedule I (Game Preview)"
+  },
+  {
+   "free": false,
    "id": "9NK039GWVTVC",
    "title": "Scramble Knights Online (Game Preview)"
   },
@@ -3121,7 +3141,7 @@
    "title": "Zuma's Revenge!"
   }
  ],
- "fetched": "2026-12-09",
+ "fetched": "2026-12-11",
  "pc": [
   {
    "free": false,
@@ -3412,6 +3432,21 @@
    "free": false,
    "id": "9N4ZMKC3GX4M",
    "title": "Beyond These Stars"
+  },
+  {
+   "free": false,
+   "id": "BP8T903FZL2X",
+   "title": "BioShock 2: Legacy Edition"
+  },
+  {
+   "free": false,
+   "id": "BTC8BR7V276X",
+   "title": "BioShock Infinite: Legacy Edition"
+  },
+  {
+   "free": false,
+   "id": "BNCBCS5RJWH7",
+   "title": "BioShock: Legacy Edition"
   },
   {
    "free": false,
@@ -4952,6 +4987,11 @@
    "free": false,
    "id": "9PPH71DV44T7",
    "title": "Sandustry (Game Preview)"
+  },
+  {
+   "free": false,
+   "id": "9NJ383M4K6ZL",
+   "title": "Schedule I (Game Preview)"
   },
   {
    "free": false,
