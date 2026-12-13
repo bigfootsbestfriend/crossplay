@@ -426,14 +426,14 @@
   },
   "external_games": [
    {
-    "external_game_source": 3,
-    "id": 140154,
-    "uid": "18538"
-   },
-   {
     "external_game_source": 14,
     "id": 1187615,
     "uid": "16984"
+   },
+   {
+    "external_game_source": 3,
+    "id": 140154,
+    "uid": "18538"
    }
   ],
   "first_release_date": 972777600,
@@ -1518,7 +1518,7 @@
     "name": "Action"
    }
   ],
-  "total_rating_count": 694,
+  "total_rating_count": 695,
   "url": "https://www.igdb.com/games/a-way-out",
   "videos": [
    {
@@ -1789,11 +1789,6 @@
    },
    {
     "external_game_source": 26,
-    "id": 3239749,
-    "uid": "6e1b49b0a42f415b9fa77ca632059209"
-   },
-   {
-    "external_game_source": 26,
     "id": 2178600,
     "uid": "aa00d9bd-9876-4a19-895c-ee21b4893c48"
    },
@@ -1801,6 +1796,11 @@
     "external_game_source": 26,
     "id": 2625400,
     "uid": "eeb3314461744b51b53c0c00001a2173"
+   },
+   {
+    "external_game_source": 26,
+    "id": 3239749,
+    "uid": "6e1b49b0a42f415b9fa77ca632059209"
    },
    {
     "external_game_source": 36,
@@ -2053,11 +2053,6 @@
     "url": "https://en.wikipedia.org/wiki/ARC_Raiders"
    },
    {
-    "id": 890110,
-    "type": 2,
-    "url": "https://arc-raiders.fandom.com/wiki/Arc_Raiders_Wiki"
-   },
-   {
     "id": 925336,
     "type": 8,
     "url": "https://www.instagram.com/arc_raiders/"
@@ -2081,6 +2076,11 @@
     "id": 665929,
     "type": 9,
     "url": "https://youtube.com/@ARCRaidersGame"
+   },
+   {
+    "id": 1173630,
+    "type": 2,
+    "url": "https://arcraiders.wiki/"
    }
   ]
  },
@@ -4199,7 +4199,7 @@
     "name": "Fantasy"
    }
   ],
-  "total_rating_count": 23,
+  "total_rating_count": 24,
   "url": "https://www.igdb.com/games/age-of-mythology-retold",
   "videos": [
    {
@@ -6436,7 +6436,7 @@
     "name": "Science fiction"
    }
   ],
-  "total_rating_count": 681,
+  "total_rating_count": 682,
   "url": "https://www.igdb.com/games/apex-legends",
   "videos": [
    {
@@ -9258,7 +9258,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 133,
+  "total_rating_count": 134,
   "url": "https://www.igdb.com/games/astroneer",
   "videos": [
    {
@@ -9626,6 +9626,12 @@
   ]
  },
  "Back 4 Blood": {
+  "collections": [
+   {
+    "id": 16244,
+    "name": "Back 4 Blood"
+   }
+  ],
   "cover": {
    "id": 122455,
    "image_id": "co2mhj"
@@ -10533,7 +10539,7 @@
     "name": "Fantasy"
    }
   ],
-  "total_rating_count": 1700,
+  "total_rating_count": 1703,
   "url": "https://www.igdb.com/games/baldurs-gate-iii",
   "videos": [
    {
@@ -11602,7 +11608,7 @@
     "name": "Warfare"
    }
   ],
-  "total_rating_count": 157,
+  "total_rating_count": 158,
   "url": "https://www.igdb.com/games/battlefield-2042",
   "videos": [
    {
@@ -13708,7 +13714,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 213,
+  "total_rating_count": 214,
   "url": "https://www.igdb.com/games/black-desert",
   "videos": [
    {
@@ -14517,7 +14523,7 @@
     "name": "Action"
    }
   ],
-  "total_rating_count": 28,
+  "total_rating_count": 29,
   "url": "https://www.igdb.com/games/blood-strike--2",
   "videos": [
    {
@@ -14810,7 +14816,7 @@
     "name": "Kids"
    }
   ],
-  "total_rating_count": 166,
+  "total_rating_count": 167,
   "url": "https://www.igdb.com/games/bloons-td-6",
   "videos": [
    {
@@ -14976,13 +14982,13 @@
    },
    {
     "external_game_source": 1,
-    "id": 13894,
-    "uid": "49520"
+    "id": 3190258,
+    "uid": "379880"
    },
    {
     "external_game_source": 1,
-    "id": 3190258,
-    "uid": "379880"
+    "id": 13894,
+    "uid": "49520"
    },
    {
     "external_game_source": 31,
@@ -15278,7 +15284,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 1896,
+  "total_rating_count": 1897,
   "url": "https://www.igdb.com/games/borderlands-2",
   "videos": [
    {
@@ -15731,7 +15737,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 613,
+  "total_rating_count": 614,
   "url": "https://www.igdb.com/games/borderlands-3",
   "videos": [
    {
@@ -15862,6 +15868,11 @@
    },
    {
     "external_game_source": 26,
+    "id": 3240146,
+    "uid": "0e36b6c361784674b56b58446cfb8593"
+   },
+   {
+    "external_game_source": 26,
     "id": 3074148,
     "uid": "ec7e3eda898e4eb2bfbde873d48ca636"
    },
@@ -15874,11 +15885,6 @@
     "external_game_source": 26,
     "id": 3240156,
     "uid": "bfa8a80e2e2e4943b12b5ebe06a90bbe"
-   },
-   {
-    "external_game_source": 26,
-    "id": 3240146,
-    "uid": "0e36b6c361784674b56b58446cfb8593"
    },
    {
     "external_game_source": 36,
@@ -17376,7 +17382,7 @@
     "name": "Survival"
    }
   ],
-  "total_rating_count": 132,
+  "total_rating_count": 133,
   "url": "https://www.igdb.com/games/brotato",
   "videos": [
    {
@@ -18033,7 +18039,7 @@
     "name": "Warfare"
    }
   ],
-  "total_rating_count": 199,
+  "total_rating_count": 200,
   "url": "https://www.igdb.com/games/call-of-duty-black-ops-6",
   "videos": [
    {
@@ -18981,13 +18987,13 @@
    },
    {
     "external_game_source": 1,
-    "id": 13277,
-    "uid": "202970"
+    "id": 321541,
+    "uid": "202990"
    },
    {
     "external_game_source": 1,
-    "id": 321541,
-    "uid": "202990"
+    "id": 13277,
+    "uid": "202970"
    },
    {
     "external_game_source": 31,
@@ -19291,7 +19297,7 @@
     "name": "Warfare"
    }
   ],
-  "total_rating_count": 949,
+  "total_rating_count": 950,
   "url": "https://www.igdb.com/games/call-of-duty-black-ops-ii",
   "videos": [
    {
@@ -19713,7 +19719,7 @@
     "name": "Warfare"
    }
   ],
-  "total_rating_count": 614,
+  "total_rating_count": 615,
   "url": "https://www.igdb.com/games/call-of-duty-black-ops-iii",
   "videos": [
    {
@@ -21178,13 +21184,13 @@
    },
    {
     "external_game_source": 1,
-    "id": 3084649,
-    "uid": "3595270"
+    "id": 2733863,
+    "uid": "2519060"
    },
    {
     "external_game_source": 1,
-    "id": 2733863,
-    "uid": "2519060"
+    "id": 3084649,
+    "uid": "3595270"
    },
    {
     "external_game_source": 20,
@@ -30116,7 +30122,7 @@
     "name": "Fantasy"
    }
   ],
-  "total_rating_count": 2030,
+  "total_rating_count": 2036,
   "url": "https://www.igdb.com/games/dark-souls-iii",
   "videos": [
    {
@@ -30533,7 +30539,7 @@
     "name": "Fantasy"
    }
   ],
-  "total_rating_count": 590,
+  "total_rating_count": 591,
   "url": "https://www.igdb.com/games/dark-souls-remastered",
   "videos": [
    {
@@ -33753,6 +33759,11 @@
   },
   "external_games": [
    {
+    "external_game_source": 14,
+    "id": 248205,
+    "uid": "370530"
+   },
+   {
     "external_game_source": 3,
     "id": 117135,
     "uid": "43874"
@@ -33761,11 +33772,6 @@
     "external_game_source": 20,
     "id": 1932201,
     "uid": "B00H51BJ0C"
-   },
-   {
-    "external_game_source": 14,
-    "id": 248205,
-    "uid": "370530"
    }
   ],
   "first_release_date": 1393459200,
@@ -35701,7 +35707,7 @@
     "name": "Fantasy"
    }
   ],
-  "total_rating_count": 584,
+  "total_rating_count": 585,
   "url": "https://www.igdb.com/games/devil-may-cry-5",
   "videos": [
    {
@@ -36774,7 +36780,7 @@
     "name": "Horror"
    }
   ],
-  "total_rating_count": 391,
+  "total_rating_count": 392,
   "url": "https://www.igdb.com/games/diablo-iv",
   "videos": [
    {
@@ -38402,7 +38408,7 @@
     "name": "Action"
    }
   ],
-  "total_rating_count": 82,
+  "total_rating_count": 81,
   "url": "https://www.igdb.com/games/dirt-5",
   "videos": [
    {
@@ -39566,7 +39572,7 @@
     "name": "Fantasy"
    }
   ],
-  "total_rating_count": 485,
+  "total_rating_count": 486,
   "url": "https://www.igdb.com/games/divinity-original-sin-ii",
   "videos": [
    {
@@ -40196,13 +40202,13 @@
    },
    {
     "external_game_source": 26,
-    "id": 3019123,
-    "uid": "082ffc60f5084ca783d75527cd6771a1"
+    "id": 3019135,
+    "uid": "f84970079efb43bb82444b4c55d8a5c8"
    },
    {
     "external_game_source": 26,
-    "id": 3019135,
-    "uid": "f84970079efb43bb82444b4c55d8a5c8"
+    "id": 3019123,
+    "uid": "082ffc60f5084ca783d75527cd6771a1"
    },
    {
     "external_game_source": 54,
@@ -40593,7 +40599,7 @@
     "name": "Warfare"
    }
   ],
-  "total_rating_count": 791,
+  "total_rating_count": 792,
   "url": "https://www.igdb.com/games/doom-eternal",
   "videos": [
    {
@@ -40788,13 +40794,13 @@
    },
    {
     "external_game_source": 1,
-    "id": 214838,
-    "uid": "678950"
+    "id": 3183491,
+    "uid": "1725510"
    },
    {
     "external_game_source": 1,
-    "id": 3183491,
-    "uid": "1725510"
+    "id": 214838,
+    "uid": "678950"
    },
    {
     "external_game_source": 20,
@@ -41122,7 +41128,7 @@
     "name": "Science fiction"
    }
   ],
-  "total_rating_count": 252,
+  "total_rating_count": 253,
   "url": "https://www.igdb.com/games/dragon-ball-fighterz",
   "videos": [
    {
@@ -42170,15 +42176,6 @@
   "involved_companies": [
    {
     "company": {
-     "id": 1394,
-     "name": "Omega Force"
-    },
-    "developer": true,
-    "id": 80814,
-    "publisher": false
-   },
-   {
-    "company": {
      "id": 70,
      "name": "Nintendo"
     },
@@ -42192,7 +42189,7 @@
      "name": "Square Enix"
     },
     "developer": false,
-    "id": 141059,
+    "id": 369066,
     "publisher": true
    },
    {
@@ -42201,7 +42198,34 @@
      "name": "Square Enix Business Division 5"
     },
     "developer": true,
-    "id": 253274,
+    "id": 369067,
+    "publisher": false
+   },
+   {
+    "company": {
+     "id": 1394,
+     "name": "Omega Force"
+    },
+    "developer": true,
+    "id": 433218,
+    "publisher": false
+   },
+   {
+    "company": {
+     "id": 2161,
+     "name": "Armor Project"
+    },
+    "developer": false,
+    "id": 369068,
+    "publisher": false
+   },
+   {
+    "company": {
+     "id": 11740,
+     "name": "Bird Studio"
+    },
+    "developer": false,
+    "id": 369069,
     "publisher": false
    }
   ],
@@ -44281,7 +44305,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 1090,
+  "total_rating_count": 1091,
   "url": "https://www.igdb.com/games/dying-light",
   "videos": [
    {
@@ -44949,13 +44973,13 @@
    },
    {
     "external_game_source": 26,
-    "id": 3019205,
-    "uid": "f3f0500c574945f786758926264d55ee"
+    "id": 3238792,
+    "uid": "0f435477316f4bb18b5aae302c713c0b"
    },
    {
     "external_game_source": 26,
-    "id": 3238792,
-    "uid": "0f435477316f4bb18b5aae302c713c0b"
+    "id": 3019205,
+    "uid": "f3f0500c574945f786758926264d55ee"
    },
    {
     "external_game_source": 26,
@@ -47088,7 +47112,7 @@
     "name": "Non-fiction"
    }
   ],
-  "total_rating_count": 49,
+  "total_rating_count": 50,
   "url": "https://www.igdb.com/games/ea-sports-fc-26",
   "videos": [
    {
@@ -47357,7 +47381,7 @@
     "name": "Non-fiction"
    }
   ],
-  "total_rating_count": 9,
+  "total_rating_count": 11,
   "url": "https://www.igdb.com/games/ea-sports-fc-27",
   "videos": [
    {
@@ -47696,20 +47720,8 @@
   "screenshots": [
    {
     "height": 1080,
-    "id": 1139450,
-    "image_id": "scof7e",
-    "width": 1920
-   },
-   {
-    "height": 1080,
     "id": 1139451,
     "image_id": "scof7f",
-    "width": 1920
-   },
-   {
-    "height": 1080,
-    "id": 1139452,
-    "image_id": "scof7g",
     "width": 1920
    },
    {
@@ -47723,6 +47735,18 @@
     "id": 1139454,
     "image_id": "scof7i",
     "width": 1920
+   },
+   {
+    "height": 1080,
+    "id": 1139450,
+    "image_id": "scof7e",
+    "width": 1920
+   },
+   {
+    "height": 1080,
+    "id": 1139452,
+    "image_id": "scof7g",
+    "width": 1920
    }
   ],
   "slug": "ea-sports-ufc-5",
@@ -47732,7 +47756,7 @@
     "name": "Action"
    }
   ],
-  "total_rating_count": 16,
+  "total_rating_count": 17,
   "url": "https://www.igdb.com/games/ea-sports-ufc-5",
   "videos": [
    {
@@ -48156,264 +48180,9 @@
   },
   "external_games": [
    {
-    "external_game_source": 14,
-    "id": 1914490,
-    "uid": "512953"
-   },
-   {
-    "external_game_source": 3,
-    "id": 1775842,
-    "uid": "73745"
-   },
-   {
-    "external_game_source": 36,
-    "id": 2172221,
-    "uid": "10000333"
-   },
-   {
-    "external_game_source": 11,
-    "id": 2270864,
-    "uid": "9P3J32CTXLRZ"
-   },
-   {
-    "external_game_source": 1,
-    "id": 2084186,
-    "uid": "1245620"
-   },
-   {
     "external_game_source": 20,
-    "id": 3190344,
-    "uid": "B09MG3FTNC"
-   },
-   {
-    "external_game_source": 20,
-    "id": 3223289,
-    "uid": "B09W9WGSVL"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2167628,
-    "uid": "B09L19LT8Q"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2062924,
-    "uid": "B097B15N2T"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2241810,
-    "uid": "B09QPZHJH9"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2636628,
-    "uid": "B09SMC6J15"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2064411,
-    "uid": "B097M66Y91"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2063058,
-    "uid": "B0979YW1Z9"
-   },
-   {
-    "external_game_source": 20,
-    "id": 3219800,
-    "uid": "B0H7Q922M5"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2241788,
-    "uid": "B09QPYZ6R2"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2062922,
-    "uid": "B0977LKSQ6"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2184002,
-    "uid": "B09P1MVC4J"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2233921,
-    "uid": "B09R3C1QHH"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2636627,
-    "uid": "B09SMC6J15"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2857523,
-    "uid": "B09R3HR7NY"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2233945,
-    "uid": "B09R3DSJMS"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2271134,
-    "uid": "B09QPYY5HJ"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2682308,
-    "uid": "B0B7RSBXFT"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2167564,
-    "uid": "B09L1C64SN"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2636625,
-    "uid": "B09SMC6J15"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2233934,
-    "uid": "B09R3HR7NY"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2254918,
-    "uid": "B09QPZHJH9"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2183928,
-    "uid": "B09P1LBC7K"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2225478,
-    "uid": "B09QQT2NWG"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2062880,
-    "uid": "B0977PVNYX"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2635202,
-    "uid": "B097M66Y91"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2882831,
-    "uid": "B09R3C1QHH"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2682054,
-    "uid": "B0B7RSBXFT"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2254996,
-    "uid": "B09QPYY5HJ"
-   },
-   {
-    "external_game_source": 20,
-    "id": 3232857,
-    "uid": "B07T8J27XQ"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2682210,
-    "uid": "B0B7RSBXFT"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2241900,
-    "uid": "B09QPYY5HJ"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2233957,
-    "uid": "B09R3BZHXX"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2184011,
-    "uid": "B09P1LTGH5"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2254935,
-    "uid": "B09SQ6VGTB"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2254895,
-    "uid": "B09SMC6J15"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2254892,
-    "uid": "B09QPYZ6R2"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2088476,
-    "uid": "B09D4KSL1B"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2635204,
-    "uid": "B097M66Y91"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2225572,
-    "uid": "B09QQYB8D9"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2271058,
-    "uid": "B09QPZHJH9"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2271018,
-    "uid": "B09QPYZ6R2"
-   },
-   {
-    "external_game_source": 20,
-    "id": 1933890,
-    "uid": "B07T8J15JQ"
-   },
-   {
-    "external_game_source": 20,
-    "id": 1932061,
-    "uid": "B07SMBNTSJ"
-   },
-   {
-    "external_game_source": 20,
-    "id": 1930111,
-    "uid": "B07SPYK271"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2062942,
-    "uid": "B0977QP5L6"
-   },
-   {
-    "external_game_source": 20,
-    "id": 2063046,
-    "uid": "B0977MY2WM"
+    "id": 3190333,
+    "uid": "B09MG5LQ18"
    },
    {
     "external_game_source": 20,
@@ -48422,8 +48191,263 @@
    },
    {
     "external_game_source": 20,
-    "id": 3190333,
-    "uid": "B09MG5LQ18"
+    "id": 2063046,
+    "uid": "B0977MY2WM"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2062942,
+    "uid": "B0977QP5L6"
+   },
+   {
+    "external_game_source": 20,
+    "id": 1930111,
+    "uid": "B07SPYK271"
+   },
+   {
+    "external_game_source": 20,
+    "id": 1932061,
+    "uid": "B07SMBNTSJ"
+   },
+   {
+    "external_game_source": 3,
+    "id": 1775842,
+    "uid": "73745"
+   },
+   {
+    "external_game_source": 20,
+    "id": 1933890,
+    "uid": "B07T8J15JQ"
+   },
+   {
+    "external_game_source": 11,
+    "id": 2270864,
+    "uid": "9P3J32CTXLRZ"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2271018,
+    "uid": "B09QPYZ6R2"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2271058,
+    "uid": "B09QPZHJH9"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2225572,
+    "uid": "B09QQYB8D9"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2635204,
+    "uid": "B097M66Y91"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2088476,
+    "uid": "B09D4KSL1B"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2254892,
+    "uid": "B09QPYZ6R2"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2254895,
+    "uid": "B09SMC6J15"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2254935,
+    "uid": "B09SQ6VGTB"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2184011,
+    "uid": "B09P1LTGH5"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2233957,
+    "uid": "B09R3BZHXX"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2241900,
+    "uid": "B09QPYY5HJ"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2682210,
+    "uid": "B0B7RSBXFT"
+   },
+   {
+    "external_game_source": 20,
+    "id": 3232857,
+    "uid": "B07T8J27XQ"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2254996,
+    "uid": "B09QPYY5HJ"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2682054,
+    "uid": "B0B7RSBXFT"
+   },
+   {
+    "external_game_source": 14,
+    "id": 1914490,
+    "uid": "512953"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2882831,
+    "uid": "B09R3C1QHH"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2635202,
+    "uid": "B097M66Y91"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2062880,
+    "uid": "B0977PVNYX"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2225478,
+    "uid": "B09QQT2NWG"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2183928,
+    "uid": "B09P1LBC7K"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2254918,
+    "uid": "B09QPZHJH9"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2233934,
+    "uid": "B09R3HR7NY"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2636625,
+    "uid": "B09SMC6J15"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2167564,
+    "uid": "B09L1C64SN"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2682308,
+    "uid": "B0B7RSBXFT"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2271134,
+    "uid": "B09QPYY5HJ"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2233945,
+    "uid": "B09R3DSJMS"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2857523,
+    "uid": "B09R3HR7NY"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2636627,
+    "uid": "B09SMC6J15"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2233921,
+    "uid": "B09R3C1QHH"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2184002,
+    "uid": "B09P1MVC4J"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2062922,
+    "uid": "B0977LKSQ6"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2241788,
+    "uid": "B09QPYZ6R2"
+   },
+   {
+    "external_game_source": 20,
+    "id": 3219800,
+    "uid": "B0H7Q922M5"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2063058,
+    "uid": "B0979YW1Z9"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2064411,
+    "uid": "B097M66Y91"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2636628,
+    "uid": "B09SMC6J15"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2241810,
+    "uid": "B09QPZHJH9"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2062924,
+    "uid": "B097B15N2T"
+   },
+   {
+    "external_game_source": 20,
+    "id": 2167628,
+    "uid": "B09L19LT8Q"
+   },
+   {
+    "external_game_source": 1,
+    "id": 2084186,
+    "uid": "1245620"
+   },
+   {
+    "external_game_source": 20,
+    "id": 3223289,
+    "uid": "B09W9WGSVL"
+   },
+   {
+    "external_game_source": 20,
+    "id": 3190344,
+    "uid": "B09MG3FTNC"
+   },
+   {
+    "external_game_source": 36,
+    "id": 2172221,
+    "uid": "10000333"
    }
   ],
   "first_release_date": 1645747200,
@@ -48605,7 +48629,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 2382,
+  "total_rating_count": 2389,
   "url": "https://www.igdb.com/games/elden-ring",
   "videos": [
    {
@@ -49883,7 +49907,7 @@
     "name": "Survival"
    }
   ],
-  "total_rating_count": 82,
+  "total_rating_count": 83,
   "url": "https://www.igdb.com/games/enshrouded",
   "videos": [
    {
@@ -50956,7 +50980,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 429,
+  "total_rating_count": 430,
   "url": "https://www.igdb.com/games/euro-truck-simulator-2",
   "videos": [
    {
@@ -51141,6 +51165,15 @@
     "developer": false,
     "id": 278326,
     "publisher": true
+   },
+   {
+    "company": {
+     "id": 54212,
+     "name": "Paradox Tinto"
+    },
+    "developer": true,
+    "id": 432793,
+    "publisher": false
    }
   ],
   "multiplayer_modes": [
@@ -51528,7 +51561,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 105,
+  "total_rating_count": 106,
   "url": "https://www.igdb.com/games/eve-online",
   "videos": [
    {
@@ -53412,7 +53445,7 @@
     "name": "Non-fiction"
    }
   ],
-  "total_rating_count": 116,
+  "total_rating_count": 117,
   "url": "https://www.igdb.com/games/fifa-22",
   "videos": [
    {
@@ -54572,7 +54605,7 @@
     "name": "Sandbox"
    }
   ],
-  "total_rating_count": 318,
+  "total_rating_count": 319,
   "url": "https://www.igdb.com/games/factorio",
   "videos": [
    {
@@ -55631,7 +55664,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 302,
+  "total_rating_count": 303,
   "url": "https://www.igdb.com/games/fallout-76",
   "videos": [
    {
@@ -58263,7 +58296,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 48,
+  "total_rating_count": 49,
   "url": "https://www.igdb.com/games/final-fantasy-xi-online",
   "videos": [
    {
@@ -59541,7 +59574,7 @@
    }
   ],
   "slug": "fishing-planet",
-  "total_rating_count": 38,
+  "total_rating_count": 39,
   "url": "https://www.igdb.com/games/fishing-planet",
   "videos": [
    {
@@ -61039,7 +61072,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 1034,
+  "total_rating_count": 1038,
   "url": "https://www.igdb.com/games/fortnite",
   "videos": [
    {
@@ -61101,6 +61134,11 @@
     "id": 164700,
     "name": "Trailer",
     "video_id": "B3z1Gkud9Cc"
+   },
+   {
+    "id": 206702,
+    "name": "Trailer",
+    "video_id": "2rB675svEGA"
    }
   ],
   "websites": [
@@ -65023,7 +65061,7 @@
     "name": "Sandbox"
    }
   ],
-  "total_rating_count": 491,
+  "total_rating_count": 492,
   "url": "https://www.igdb.com/games/garry-s-mod",
   "videos": [
    {
@@ -65809,7 +65847,7 @@
     "name": "Science fiction"
    }
   ],
-  "total_rating_count": 27,
+  "total_rating_count": 30,
   "url": "https://www.igdb.com/games/gears-of-war-e-day",
   "videos": [
    {
@@ -68791,7 +68829,7 @@
     "name": "Party"
    }
   ],
-  "total_rating_count": 26,
+  "total_rating_count": 27,
   "url": "https://www.igdb.com/games/goose-goose-duck",
   "videos": [
    {
@@ -70711,7 +70749,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 6107,
+  "total_rating_count": 6117,
   "url": "https://www.igdb.com/games/grand-theft-auto-v",
   "videos": [
    {
@@ -70847,14 +70885,6 @@
    {
     "id": 1,
     "name": "Single player"
-   },
-   {
-    "id": 2,
-    "name": "Multiplayer"
-   },
-   {
-    "id": 3,
-    "name": "Co-operative"
    }
   ],
   "game_type": 0,
@@ -71057,7 +71087,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 367,
+  "total_rating_count": 397,
   "url": "https://www.igdb.com/games/grand-theft-auto-vi",
   "videos": [
    {
@@ -72399,7 +72429,7 @@
     "name": "Survival"
    }
   ],
-  "total_rating_count": 131,
+  "total_rating_count": 132,
   "url": "https://www.igdb.com/games/grounded",
   "videos": [
    {
@@ -73689,8 +73719,8 @@
  },
  "Gunfire Reborn": {
   "cover": {
-   "id": 636827,
-   "image_id": "codndn"
+   "id": 649904,
+   "image_id": "codxgw"
   },
   "external_games": [
    {
@@ -76302,11 +76332,6 @@
    },
    {
     "external_game_source": 26,
-    "id": 3017972,
-    "uid": "1ff858e1c36b45c9a54ca66c4279dbb1"
-   },
-   {
-    "external_game_source": 26,
     "id": 3018213,
     "uid": "b059a50c3812477bbcfb69b2488f5ca7"
    },
@@ -76314,6 +76339,11 @@
     "external_game_source": 26,
     "id": 3018204,
     "uid": "5cee37b551534963887a11f6744f6951"
+   },
+   {
+    "external_game_source": 26,
+    "id": 3017972,
+    "uid": "1ff858e1c36b45c9a54ca66c4279dbb1"
    },
    {
     "external_game_source": 36,
@@ -76707,6 +76737,10 @@
    {
     "id": 15,
     "name": "Strategy"
+   },
+   {
+    "id": 24,
+    "name": "Tactical"
    }
   ],
   "hypes": 12,
@@ -76792,6 +76826,14 @@
    {
     "id": 1,
     "name": "Action"
+   },
+   {
+    "id": 22,
+    "name": "Historical"
+   },
+   {
+    "id": 39,
+    "name": "Warfare"
    }
   ],
   "url": "https://www.igdb.com/games/hell-let-loose-vietnam",
@@ -81199,6 +81241,12 @@
   ]
  },
  "It Takes Two": {
+  "collections": [
+   {
+    "id": 16240,
+    "name": "It Takes Two"
+   }
+  ],
   "cover": {
    "id": 515911,
    "image_id": "cob22v"
@@ -81530,7 +81578,7 @@
     "name": "Action"
    }
   ],
-  "total_rating_count": 1212,
+  "total_rating_count": 1215,
   "url": "https://www.igdb.com/games/it-takes-two",
   "videos": [
    {
@@ -82723,13 +82771,13 @@
    },
    {
     "external_game_source": 1,
-    "id": 12745,
-    "uid": "232090"
+    "id": 3183482,
+    "uid": "1087490"
    },
    {
     "external_game_source": 1,
-    "id": 3183482,
-    "uid": "1087490"
+    "id": 12745,
+    "uid": "232090"
    },
    {
     "external_game_source": 20,
@@ -82889,7 +82937,7 @@
     "name": "Survival"
    }
   ],
-  "total_rating_count": 185,
+  "total_rating_count": 186,
   "url": "https://www.igdb.com/games/killing-floor-2",
   "videos": [
    {
@@ -88448,8 +88496,8 @@
    }
   ],
   "cover": {
-   "id": 567587,
-   "image_id": "coc5yb"
+   "id": 648413,
+   "image_id": "codwbh"
   },
   "external_games": [
    {
@@ -88632,7 +88680,7 @@
     "name": "Science fiction"
    }
   ],
-  "total_rating_count": 66,
+  "total_rating_count": 67,
   "url": "https://www.igdb.com/games/marathon--2",
   "videos": [
    {
@@ -88766,8 +88814,8 @@
  },
  "Marvel Rivals": {
   "cover": {
-   "id": 623039,
-   "image_id": "codcqn"
+   "id": 649746,
+   "image_id": "codxci"
   },
   "external_games": [
    {
@@ -92195,7 +92243,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 2115,
+  "total_rating_count": 2119,
   "url": "https://www.igdb.com/games/minecraft-java-edition",
   "videos": [
    {
@@ -93608,7 +93656,7 @@
     "name": "4X (explore, expand, exploit, and exterminate)"
    }
   ],
-  "total_rating_count": 604,
+  "total_rating_count": 605,
   "url": "https://www.igdb.com/games/minecraft--1",
   "videos": [
    {
@@ -94084,7 +94132,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 2115,
+  "total_rating_count": 2119,
   "url": "https://www.igdb.com/games/minecraft-java-edition",
   "videos": [
    {
@@ -95285,9 +95333,19 @@
     "name": "PlayStation 4"
    },
    {
+    "abbreviation": "Android",
+    "id": 34,
+    "name": "Android"
+   },
+   {
     "abbreviation": "PC",
     "id": 6,
     "name": "PC (Microsoft Windows)"
+   },
+   {
+    "abbreviation": "iOS",
+    "id": 39,
+    "name": "iOS"
    },
    {
     "abbreviation": "PS5",
@@ -96541,13 +96599,13 @@
    },
    {
     "external_game_source": 26,
-    "id": 2565039,
-    "uid": "f0a42190-fb39-4236-9a9e-70f2f486f577"
+    "id": 2690778,
+    "uid": "7f89db821ab1441981adb4daf31c06db"
    },
    {
     "external_game_source": 26,
-    "id": 2690778,
-    "uid": "7f89db821ab1441981adb4daf31c06db"
+    "id": 2565039,
+    "uid": "f0a42190-fb39-4236-9a9e-70f2f486f577"
    },
    {
     "external_game_source": 36,
@@ -97205,7 +97263,7 @@
     "name": "Fantasy"
    }
   ],
-  "total_rating_count": 117,
+  "total_rating_count": 119,
   "url": "https://www.igdb.com/games/mortal-kombat-1--1",
   "videos": [
    {
@@ -101532,7 +101590,7 @@
     "name": "Survival"
    }
   ],
-  "total_rating_count": 61,
+  "total_rating_count": 62,
   "url": "https://www.igdb.com/games/naraka-bladepoint",
   "videos": [
    {
@@ -103353,6 +103411,16 @@
     "id": 137774,
     "name": "Gameplay Video",
     "video_id": "NvOksJviwRY"
+   },
+   {
+    "id": 206900,
+    "name": "Trailer",
+    "video_id": "NsbIU_kd5pY"
+   },
+   {
+    "id": 206901,
+    "name": "Trailer",
+    "video_id": "cnwGxaOuAMI"
    }
   ],
   "websites": [
@@ -103422,13 +103490,13 @@
   "external_games": [
    {
     "external_game_source": 5,
-    "id": 2070211,
-    "uid": "1746700646"
+    "id": 2069109,
+    "uid": "1097893768"
    },
    {
     "external_game_source": 5,
-    "id": 2069109,
-    "uid": "1097893768"
+    "id": 2070211,
+    "uid": "1746700646"
    },
    {
     "external_game_source": 15,
@@ -106509,7 +106577,7 @@
     "name": "4X (explore, expand, exploit, and exterminate)"
    }
   ],
-  "total_rating_count": 98,
+  "total_rating_count": 99,
   "url": "https://www.igdb.com/games/once-human",
   "videos": [
    {
@@ -108468,7 +108536,7 @@
     "name": "Science fiction"
    }
   ],
-  "total_rating_count": 445,
+  "total_rating_count": 446,
   "url": "https://www.igdb.com/games/overwatch--1",
   "videos": [
    {
@@ -108814,7 +108882,7 @@
     "name": "Comedy"
    }
   ],
-  "total_rating_count": 1203,
+  "total_rating_count": 1205,
   "url": "https://www.igdb.com/games/overwatch",
   "videos": [
    {
@@ -109719,7 +109787,7 @@
     "name": "Warfare"
    }
   ],
-  "total_rating_count": 632,
+  "total_rating_count": 634,
   "url": "https://www.igdb.com/games/pubg-battlegrounds",
   "videos": [
    {
@@ -110358,12 +110426,6 @@
    },
    {
     "height": 2160,
-    "id": 2008764,
-    "image_id": "sc171z0",
-    "width": 3840
-   },
-   {
-    "height": 2160,
     "id": 2008767,
     "image_id": "sc171z3",
     "width": 3840
@@ -110384,6 +110446,12 @@
     "height": 2160,
     "id": 2008772,
     "image_id": "sc171z8",
+    "width": 3840
+   },
+   {
+    "height": 2160,
+    "id": 2008764,
+    "image_id": "sc171z0",
     "width": 3840
    },
    {
@@ -110520,6 +110588,11 @@
     "id": 590621,
     "type": 9,
     "url": "https://www.youtube.com/@playPalia"
+   },
+   {
+    "id": 1172309,
+    "type": 4,
+    "url": "https://www.facebook.com/playPaIia/"
    },
    {
     "id": 1169938,
@@ -110763,7 +110836,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 311,
+  "total_rating_count": 313,
   "url": "https://www.igdb.com/games/palworld",
   "videos": [
    {
@@ -111670,7 +111743,7 @@
     "name": "Horror"
    }
   ],
-  "total_rating_count": 499,
+  "total_rating_count": 500,
   "url": "https://www.igdb.com/games/path-of-exile",
   "videos": [
    {
@@ -111765,14 +111838,19 @@
    }
   ],
   "cover": {
-   "id": 386712,
-   "image_id": "co8ae0"
+   "id": 650333,
+   "image_id": "codxst"
   },
   "external_games": [
    {
     "external_game_source": 14,
     "id": 2728587,
     "uid": "1702520304"
+   },
+   {
+    "external_game_source": 26,
+    "id": 3251121,
+    "uid": "e01064cba8a942279d66d4c181cc93cc"
    },
    {
     "external_game_source": 26,
@@ -111783,11 +111861,6 @@
     "external_game_source": 26,
     "id": 2873838,
     "uid": "b0ec9b2cc7ed43df8a42d3c59721053f"
-   },
-   {
-    "external_game_source": 26,
-    "id": 3251121,
-    "uid": "e01064cba8a942279d66d4c181cc93cc"
    },
    {
     "external_game_source": 26,
@@ -111820,7 +111893,7 @@
     "uid": "2694490"
    }
   ],
-  "first_release_date": 1733443200,
+  "first_release_date": 1796947200,
   "game_modes": [
    {
     "id": 1,
@@ -111991,7 +112064,7 @@
     "name": "Fantasy"
    }
   ],
-  "total_rating_count": 228,
+  "total_rating_count": 236,
   "url": "https://www.igdb.com/games/path-of-exile-2",
   "videos": [
    {
@@ -112043,6 +112116,16 @@
     "id": 193908,
     "name": "1.0 Full Release Trailer",
     "video_id": "BwYNNQJO-AE"
+   },
+   {
+    "id": 206957,
+    "name": "The Fall of Innocence - Release Cinematic",
+    "video_id": "OMZWxGkBE2w"
+   },
+   {
+    "id": 206958,
+    "name": "Launch Trailer",
+    "video_id": "NpK-q2hoazc"
    },
    {
     "id": 202605,
@@ -112337,7 +112420,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 11,
+  "total_rating_count": 12,
   "url": "https://www.igdb.com/games/path-of-titans",
   "videos": [
    {
@@ -113007,13 +113090,13 @@
    },
    {
     "external_game_source": 26,
-    "id": 2712436,
-    "uid": "02c5703587104770a7eaf084573467df"
+    "id": 3238157,
+    "uid": "436fd73f308543a69d117ddd1e2ebb96"
    },
    {
     "external_game_source": 26,
-    "id": 3238157,
-    "uid": "436fd73f308543a69d117ddd1e2ebb96"
+    "id": 2712436,
+    "uid": "02c5703587104770a7eaf084573467df"
    },
    {
     "external_game_source": 36,
@@ -113490,7 +113573,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 160,
+  "total_rating_count": 161,
   "url": "https://www.igdb.com/games/peak--1",
   "videos": [
    {
@@ -113880,14 +113963,14 @@
   },
   "external_games": [
    {
-    "external_game_source": 3,
-    "id": 127306,
-    "uid": "32712"
-   },
-   {
     "external_game_source": 10,
     "id": 190124,
     "uid": "UCXaLWRBzBXfljnoJDZuBD3A"
+   },
+   {
+    "external_game_source": 3,
+    "id": 127306,
+    "uid": "32712"
    }
   ],
   "first_release_date": 1341360000,
@@ -114520,7 +114603,7 @@
     "name": "Drama"
    }
   ],
-  "total_rating_count": 12,
+  "total_rating_count": 13,
   "url": "https://www.igdb.com/games/phantasy-star-online-2-new-genesis",
   "videos": [
    {
@@ -114847,6 +114930,11 @@
   },
   "external_games": [
    {
+    "external_game_source": 14,
+    "id": 250568,
+    "uid": "13884"
+   },
+   {
     "external_game_source": 3,
     "id": 1429302,
     "uid": "46553"
@@ -114855,11 +114943,6 @@
     "external_game_source": 11,
     "id": 210772,
     "uid": "9PCDNBHR11MR"
-   },
-   {
-    "external_game_source": 14,
-    "id": 250568,
-    "uid": "13884"
    }
   ],
   "first_release_date": 1494892800,
@@ -117279,7 +117362,7 @@
     "name": "Comedy"
    }
   ],
-  "total_rating_count": 4569,
+  "total_rating_count": 4576,
   "url": "https://www.igdb.com/games/portal-2",
   "videos": [
    {
@@ -120261,7 +120344,7 @@
     "name": "Stealth"
    }
   ],
-  "total_rating_count": 170,
+  "total_rating_count": 171,
   "url": "https://www.igdb.com/games/repo",
   "videos": [
    {
@@ -121052,9 +121135,9 @@
   },
   "external_games": [
    {
-    "external_game_source": 20,
-    "id": 1930455,
-    "uid": "B009S4JTTC"
+    "external_game_source": 14,
+    "id": 1187305,
+    "uid": "65877"
    },
    {
     "external_game_source": 3,
@@ -121062,9 +121145,9 @@
     "uid": "38458"
    },
    {
-    "external_game_source": 14,
-    "id": 1187305,
-    "uid": "65877"
+    "external_game_source": 20,
+    "id": 1930455,
+    "uid": "B009S4JTTC"
    }
   ],
   "first_release_date": 1353974400,
@@ -121857,11 +121940,6 @@
   ],
   "websites": [
    {
-    "id": 830398,
-    "type": 1,
-    "url": "https://voidinteractive.net/ready-or-not/"
-   },
-   {
     "id": 402019,
     "type": 6,
     "url": "https://www.twitch.tv/directory/game/Ready%20or%20Not"
@@ -121925,6 +122003,11 @@
     "id": 577034,
     "type": 18,
     "url": "https://discord.gg/invite/readyornot"
+   },
+   {
+    "id": 1176512,
+    "type": 1,
+    "url": "https://voidinteractive.net/interactive/games/ready-or-not/"
    }
   ]
  },
@@ -123133,7 +123216,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 3990,
+  "total_rating_count": 3998,
   "url": "https://www.igdb.com/games/red-dead-redemption-2",
   "videos": [
    {
@@ -125831,7 +125914,7 @@
     "name": "Survival"
    }
   ],
-  "total_rating_count": 280,
+  "total_rating_count": 282,
   "url": "https://www.igdb.com/games/risk-of-rain-2",
   "videos": [
    {
@@ -125951,13 +126034,13 @@
    },
    {
     "external_game_source": 26,
-    "id": 3019202,
-    "uid": "b2c2b3173a3c4a7d931f8c69b3909777"
+    "id": 3062890,
+    "uid": "6b787d67a0eb4384bf994bc50d14726e"
    },
    {
     "external_game_source": 26,
-    "id": 3062890,
-    "uid": "6b787d67a0eb4384bf994bc50d14726e"
+    "id": 3019202,
+    "uid": "b2c2b3173a3c4a7d931f8c69b3909777"
    },
    {
     "external_game_source": 54,
@@ -127047,7 +127130,7 @@
     "name": "Science fiction"
    }
   ],
-  "total_rating_count": 1253,
+  "total_rating_count": 1254,
   "url": "https://www.igdb.com/games/rocket-league",
   "videos": [
    {
@@ -129385,13 +129468,13 @@
    },
    {
     "external_game_source": 26,
-    "id": 3019361,
-    "uid": "18fd3d95dbad44ee806ba5ce22203937"
+    "id": 2627233,
+    "uid": "4f24dc26787d42548cc1fb452d252801"
    },
    {
     "external_game_source": 26,
-    "id": 2627233,
-    "uid": "4f24dc26787d42548cc1fb452d252801"
+    "id": 3019361,
+    "uid": "18fd3d95dbad44ee806ba5ce22203937"
    },
    {
     "external_game_source": 26,
@@ -131915,7 +131998,7 @@
     "name": "4X (explore, expand, exploit, and exterminate)"
    }
   ],
-  "total_rating_count": 1182,
+  "total_rating_count": 1183,
   "url": "https://www.igdb.com/games/sid-meier-s-civilization-v",
   "videos": [
    {
@@ -132311,7 +132394,7 @@
     "name": "4X (explore, expand, exploit, and exterminate)"
    }
   ],
-  "total_rating_count": 657,
+  "total_rating_count": 658,
   "url": "https://www.igdb.com/games/sid-meiers-civilization-vi",
   "videos": [
    {
@@ -132487,13 +132570,13 @@
    },
    {
     "external_game_source": 26,
-    "id": 3240370,
-    "uid": "5facb678961d4f90871898e73f27d45c"
+    "id": 3017465,
+    "uid": "adb17b5aedcc4179be809df28289f1c4"
    },
    {
     "external_game_source": 26,
-    "id": 3017465,
-    "uid": "adb17b5aedcc4179be809df28289f1c4"
+    "id": 3240370,
+    "uid": "5facb678961d4f90871898e73f27d45c"
    },
    {
     "external_game_source": 36,
@@ -132661,7 +132744,7 @@
     "name": "Historical"
    }
   ],
-  "total_rating_count": 29,
+  "total_rating_count": 31,
   "url": "https://www.igdb.com/games/sid-meiers-civilization-vii",
   "videos": [
    {
@@ -133310,11 +133393,6 @@
    },
    {
     "external_game_source": 26,
-    "id": 3020533,
-    "uid": "903fd2fa644c463e859c99f5955fbb7d"
-   },
-   {
-    "external_game_source": 26,
     "id": 2624363,
     "uid": "59d07f9753be4c229bd3ea54e69d4b6e"
    },
@@ -133322,6 +133400,11 @@
     "external_game_source": 26,
     "id": 2516584,
     "uid": "f1cae851-b1b0-424f-9647-6a0e5d5de694"
+   },
+   {
+    "external_game_source": 26,
+    "id": 3020533,
+    "uid": "903fd2fa644c463e859c99f5955fbb7d"
    },
    {
     "external_game_source": 54,
@@ -135270,11 +135353,6 @@
    },
    {
     "external_game_source": 26,
-    "id": 2683333,
-    "uid": "9427e007d1aa4c55ba8227dd9b5311d1"
-   },
-   {
-    "external_game_source": 26,
     "id": 2327669,
     "uid": "f932a1a1-253b-47bd-aa9a-332ec26a8c0d"
    },
@@ -135282,6 +135360,11 @@
     "external_game_source": 26,
     "id": 2624784,
     "uid": "b4ff22e576d343ac8d36f195659add4b"
+   },
+   {
+    "external_game_source": 26,
+    "id": 2683333,
+    "uid": "9427e007d1aa4c55ba8227dd9b5311d1"
    },
    {
     "external_game_source": 36,
@@ -136942,11 +137025,6 @@
    },
    {
     "external_game_source": 26,
-    "id": 3240225,
-    "uid": "766815324c364ec4bc7bce8abb68a161"
-   },
-   {
-    "external_game_source": 26,
     "id": 3070482,
     "uid": "86812dee10a54f17a319954863e1dcdd"
    },
@@ -136954,6 +137032,11 @@
     "external_game_source": 26,
     "id": 3017337,
     "uid": "e58eb8afe7924ec695c7dcd9a4dd523b"
+   },
+   {
+    "external_game_source": 26,
+    "id": 3240225,
+    "uid": "766815324c364ec4bc7bce8abb68a161"
    },
    {
     "external_game_source": 26,
@@ -141679,7 +141762,7 @@
     "name": "Warfare"
    }
   ],
-  "total_rating_count": 588,
+  "total_rating_count": 589,
   "url": "https://www.igdb.com/games/star-wars-battlefront-ii--1",
   "videos": [
    {
@@ -143124,6 +143207,10 @@
    {
     "id": 3,
     "name": "Co-operative"
+   },
+   {
+    "id": 4,
+    "name": "Split screen"
    }
   ],
   "game_type": 0,
@@ -143557,11 +143644,20 @@
    },
    {
     "company": {
+     "id": 36610,
+     "name": "Secret Mode"
+    },
+    "developer": false,
+    "id": 431484,
+    "publisher": true
+   },
+   {
+    "company": {
      "id": 17966,
      "name": "Xbox Game Studios"
     },
     "developer": false,
-    "id": 396570,
+    "id": 434009,
     "publisher": true
    }
   ],
@@ -143925,7 +144021,7 @@
     "name": "4X (explore, expand, exploit, and exterminate)"
    }
   ],
-  "total_rating_count": 290,
+  "total_rating_count": 291,
   "url": "https://www.igdb.com/games/stellaris",
   "videos": [
    {
@@ -145179,7 +145275,7 @@
     "name": "Action"
    }
   ],
-  "total_rating_count": 108,
+  "total_rating_count": 109,
   "url": "https://www.igdb.com/games/street-fighter-x-tekken",
   "videos": [
    {
@@ -146643,7 +146739,7 @@
     "name": "Survival"
    }
   ],
-  "total_rating_count": 42,
+  "total_rating_count": 43,
   "url": "https://www.igdb.com/games/subnautica-2",
   "videos": [
    {
@@ -147886,24 +147982,24 @@
   },
   "external_games": [
    {
-    "external_game_source": 3,
-    "id": 102108,
-    "uid": "59968"
-   },
-   {
-    "external_game_source": 11,
-    "id": 2514024,
-    "uid": "C3PXRMHMW3ZF"
-   },
-   {
     "external_game_source": 14,
     "id": 1192990,
     "uid": "497513"
    },
    {
+    "external_game_source": 3,
+    "id": 102108,
+    "uid": "59968"
+   },
+   {
     "external_game_source": 36,
     "id": 2171852,
     "uid": "217342"
+   },
+   {
+    "external_game_source": 11,
+    "id": 2514024,
+    "uid": "C3PXRMHMW3ZF"
    },
    {
     "external_game_source": 1,
@@ -149661,13 +149757,13 @@
    },
    {
     "external_game_source": 26,
-    "id": 3019683,
-    "uid": "288cfbba4a15440f978a772ba4719224"
+    "id": 3018826,
+    "uid": "7c38d63f62ab4339b8631a096a16edee"
    },
    {
     "external_game_source": 26,
-    "id": 3018826,
-    "uid": "7c38d63f62ab4339b8631a096a16edee"
+    "id": 3019683,
+    "uid": "288cfbba4a15440f978a772ba4719224"
    },
    {
     "external_game_source": 54,
@@ -151513,7 +151609,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 1088,
+  "total_rating_count": 1089,
   "url": "https://www.igdb.com/games/terraria",
   "videos": [
    {
@@ -153179,13 +153275,13 @@
    },
    {
     "external_game_source": 26,
-    "id": 2742467,
-    "uid": "7deb3f39776e452a916203238b7f81d7"
+    "id": 2662178,
+    "uid": "dab54694d8a1420d83ca630bc4340444"
    },
    {
     "external_game_source": 26,
-    "id": 2662178,
-    "uid": "dab54694d8a1420d83ca630bc4340444"
+    "id": 2742467,
+    "uid": "7deb3f39776e452a916203238b7f81d7"
    },
    {
     "external_game_source": 54,
@@ -153492,7 +153588,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 50,
+  "total_rating_count": 51,
   "url": "https://www.igdb.com/games/the-crew-motorfest",
   "videos": [
    {
@@ -155845,14 +155941,19 @@
    }
   ],
   "cover": {
-   "id": 578103,
-   "image_id": "coce2f"
+   "id": 648339,
+   "image_id": "codw9f"
   },
   "external_games": [
    {
     "external_game_source": 14,
     "id": 1883145,
     "uid": "518144"
+   },
+   {
+    "external_game_source": 26,
+    "id": 3020123,
+    "uid": "f8728e514c5444b292b83a76706684f3"
    },
    {
     "external_game_source": 26,
@@ -155863,11 +155964,6 @@
     "external_game_source": 26,
     "id": 2626579,
     "uid": "1e6c33bd3dc742c8b224a9dc6958660e"
-   },
-   {
-    "external_game_source": 26,
-    "id": 3020123,
-    "uid": "f8728e514c5444b292b83a76706684f3"
    },
    {
     "external_game_source": 36,
@@ -155958,6 +156054,18 @@
    }
   ],
   "screenshots": [
+   {
+    "height": 1080,
+    "id": 2013623,
+    "image_id": "sc175pz",
+    "width": 1920
+   },
+   {
+    "height": 1080,
+    "id": 2013624,
+    "image_id": "sc175q0",
+    "width": 1920
+   },
    {
     "height": 1080,
     "id": 1679318,
@@ -156056,6 +156164,16 @@
     "id": 179540,
     "name": "Gameplay Trailer",
     "video_id": "W3lwJnw4nxk"
+   },
+   {
+    "id": 206227,
+    "name": "Gameplay Trailer",
+    "video_id": "_XsKr0VCx94"
+   },
+   {
+    "id": 206228,
+    "name": "Cinematic Trailer",
+    "video_id": "hDwYopX5Nmc"
    }
   ],
   "websites": [
@@ -157668,6 +157786,10 @@
    {
     "id": 17,
     "name": "Fantasy"
+   },
+   {
+    "id": 27,
+    "name": "Comedy"
    }
   ],
   "total_rating_count": 94,
@@ -167046,7 +167168,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 339,
+  "total_rating_count": 341,
   "url": "https://www.igdb.com/games/valheim",
   "videos": [
    {
@@ -167323,7 +167445,7 @@
     "name": "Science fiction"
    }
   ],
-  "total_rating_count": 526,
+  "total_rating_count": 527,
   "url": "https://www.igdb.com/games/valorant",
   "videos": [
    {
@@ -171443,7 +171565,7 @@
     "name": "Science fiction"
    }
   ],
-  "total_rating_count": 552,
+  "total_rating_count": 553,
   "url": "https://www.igdb.com/games/warframe",
   "videos": [
    {
@@ -172294,13 +172416,13 @@
   "external_games": [
    {
     "external_game_source": 5,
-    "id": 2629729,
-    "uid": "1347700224"
+    "id": 2869484,
+    "uid": "1799198959"
    },
    {
     "external_game_source": 5,
-    "id": 2869484,
-    "uid": "1799198959"
+    "id": 2629729,
+    "uid": "1347700224"
    },
    {
     "external_game_source": 14,
@@ -172660,8 +172782,13 @@
    },
    {
     "external_game_source": 26,
-    "id": 3019331,
-    "uid": "4382c0cece1e417e98a506e781c0f1fc"
+    "id": 3237721,
+    "uid": "0d41fe8841fb47b7af16ed6c3cc97320"
+   },
+   {
+    "external_game_source": 26,
+    "id": 3018922,
+    "uid": "6c6687926a9d47d7a56e53500ca406df"
    },
    {
     "external_game_source": 26,
@@ -172670,18 +172797,13 @@
    },
    {
     "external_game_source": 26,
-    "id": 3237721,
-    "uid": "0d41fe8841fb47b7af16ed6c3cc97320"
-   },
-   {
-    "external_game_source": 26,
     "id": 3019333,
     "uid": "f1888bd03d0a46c3a80ba078b25c5883"
    },
    {
     "external_game_source": 26,
-    "id": 3018922,
-    "uid": "6c6687926a9d47d7a56e53500ca406df"
+    "id": 3019331,
+    "uid": "4382c0cece1e417e98a506e781c0f1fc"
    },
    {
     "external_game_source": 26,
@@ -174238,7 +174360,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 775,
+  "total_rating_count": 776,
   "url": "https://www.igdb.com/games/watch-dogs-2",
   "videos": [
    {
@@ -174859,14 +174981,14 @@
   },
   "external_games": [
    {
-    "external_game_source": 3,
-    "id": 122107,
-    "uid": "38462"
-   },
-   {
     "external_game_source": 14,
     "id": 1922995,
     "uid": "65879"
+   },
+   {
+    "external_game_source": 3,
+    "id": 122107,
+    "uid": "38462"
    }
   ],
   "first_release_date": 1352160000,
@@ -175314,13 +175436,13 @@
    },
    {
     "external_game_source": 26,
-    "id": 3239295,
-    "uid": "a2cf715e0d5a4e80ac2ae2845cfba745"
+    "id": 3238777,
+    "uid": "37ffbd029d9e444889c8173ae0efc523"
    },
    {
     "external_game_source": 26,
-    "id": 3238777,
-    "uid": "37ffbd029d9e444889c8173ae0efc523"
+    "id": 3239295,
+    "uid": "a2cf715e0d5a4e80ac2ae2845cfba745"
    },
    {
     "external_game_source": 54,
@@ -177813,7 +177935,7 @@
     "name": "Warfare"
    }
   ],
-  "total_rating_count": 320,
+  "total_rating_count": 324,
   "url": "https://www.igdb.com/games/world-of-tanks",
   "videos": [
    {
@@ -178300,7 +178422,7 @@
     "name": "Action"
    }
   ],
-  "total_rating_count": 12,
+  "total_rating_count": 13,
   "url": "https://www.igdb.com/games/world-of-tanks-heat",
   "videos": [
    {
@@ -178791,7 +178913,7 @@
     "name": "Warfare"
    }
   ],
-  "total_rating_count": 919,
+  "total_rating_count": 920,
   "url": "https://www.igdb.com/games/world-of-warcraft",
   "videos": [
    {
@@ -178865,8 +178987,8 @@
  },
  "World of Warships: Legends": {
   "cover": {
-   "id": 578116,
-   "image_id": "coce2s"
+   "id": 648288,
+   "image_id": "codw80"
   },
   "external_games": [
    {
@@ -179468,13 +179590,13 @@
   "external_games": [
    {
     "external_game_source": 5,
-    "id": 78500,
-    "uid": "1387286368"
+    "id": 2069197,
+    "uid": "1448620034"
    },
    {
     "external_game_source": 5,
-    "id": 2069197,
-    "uid": "1448620034"
+    "id": 78500,
+    "uid": "1387286368"
    },
    {
     "external_game_source": 14,
@@ -180638,7 +180760,7 @@
     "name": "Open world"
    }
   ],
-  "total_rating_count": 301,
+  "total_rating_count": 304,
   "url": "https://www.igdb.com/games/wuthering-waves",
   "videos": [
    {
@@ -181078,7 +181200,7 @@
     "name": "Science fiction"
    }
   ],
-  "total_rating_count": 453,
+  "total_rating_count": 454,
   "url": "https://www.igdb.com/games/xcom-2",
   "videos": [
    {
@@ -182165,7 +182287,7 @@
     "name": "Science fiction"
    }
   ],
-  "total_rating_count": 173,
+  "total_rating_count": 175,
   "url": "https://www.igdb.com/games/zenless-zone-zero",
   "videos": [
    {
@@ -182559,7 +182681,7 @@
     "name": "Horror"
    }
   ],
-  "total_rating_count": 49,
+  "total_rating_count": 50,
   "url": "https://www.igdb.com/games/zombie-army-4-dead-war",
   "videos": [
    {
