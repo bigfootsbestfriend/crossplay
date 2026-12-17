@@ -797,6 +797,16 @@
   },
   {
    "free": false,
+   "id": "9P66MC9GR6F0",
+   "title": "DOOM Eternal: The Ancient Gods - Part One"
+  },
+  {
+   "free": false,
+   "id": "9NJL0P4CT2NZ",
+   "title": "DOOM Eternal: The Ancient Gods - Part Two"
+  },
+  {
+   "free": false,
    "id": "9PH9X0760B0T",
    "title": "DOOM: The Dark Ages"
   },
@@ -2036,6 +2046,11 @@
    "title": "Prey"
   },
   {
+   "free": true,
+   "id": "BZMZ7NTDW331",
+   "title": "Prey®: Mooncrash (Add-On)"
+  },
+  {
    "free": false,
    "id": "9P4LSLG7B8CT",
    "title": "Prince of Persia The Lost Crown"
@@ -2587,6 +2602,11 @@
   },
   {
    "free": false,
+   "id": "C1C88LBLFLPM",
+   "title": "The Evil Within Season Pass"
+  },
+  {
+   "free": false,
    "id": "C40860J5R2MP",
    "title": "The Evil Within® 2"
   },
@@ -2654,6 +2674,11 @@
    "free": false,
    "id": "9N034X5G08B7",
    "title": "The Royal Writ"
+  },
+  {
+   "free": false,
+   "id": "BSP93M3CQ01C",
+   "title": "The Scorchers"
   },
   {
    "free": false,
@@ -2967,6 +2992,11 @@
   },
   {
    "free": false,
+   "id": "BXPMMFDPQF0G",
+   "title": "Wasteland Sewer Missions"
+  },
+  {
+   "free": false,
    "id": "BSXLFN5QQZSC",
    "title": "Watch Dogs®2"
   },
@@ -3047,6 +3077,11 @@
   },
   {
    "free": false,
+   "id": "BRTZ2V76K66M",
+   "title": "Wolfenstein® II: The Freedom Chronicles Season Pass"
+  },
+  {
+   "free": false,
    "id": "C4LLMHFQ1BXQ",
    "title": "Wolfenstein® II: The New Colossus™"
   },
@@ -3116,7 +3151,7 @@
    "title": "Zuma's Revenge!"
   }
  ],
- "fetched": "2026-12-16",
+ "fetched": "2026-12-17",
  "pc": [
   {
    "free": false,
@@ -3792,6 +3827,16 @@
    "free": false,
    "id": "9PK09BL31FK1",
    "title": "DOOM Eternal Standard Edition (PC)"
+  },
+  {
+   "free": false,
+   "id": "9PLHDCMXH1TL",
+   "title": "DOOM Eternal: The Ancient Gods - Part One (PC)"
+  },
+  {
+   "free": false,
+   "id": "9N9LXX68LKWF",
+   "title": "DOOM Eternal: The Ancient Gods - Part Two (PC)"
   },
   {
    "free": false,
@@ -4760,6 +4805,11 @@
   },
   {
    "free": false,
+   "id": "9MSVGC96BBHP",
+   "title": "Prey®: Mooncrash (Add-On)"
+  },
+  {
+   "free": false,
    "id": "9PDCBPJ8C47K",
    "title": "Prince of Persia The Lost Crown"
   },
@@ -5622,6 +5672,11 @@
    "free": false,
    "id": "9NDBKK9G0FHL",
    "title": "Wolfenstein II: Standard Edition"
+  },
+  {
+   "free": false,
+   "id": "9NQT9MRSFSZ5",
+   "title": "Wolfenstein II: The Freedom Chronicles Season Pass"
   },
   {
    "free": false,
