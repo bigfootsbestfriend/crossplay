@@ -2417,6 +2417,11 @@
   },
   {
    "free": false,
+   "id": "9N77PDNB7CWZ",
+   "title": "Starfield: Shattered Space"
+  },
+  {
+   "free": false,
    "id": "BT3KQ8HLLZ6K",
    "title": "Starlink: Battle for Atlas™"
   },
@@ -3151,7 +3156,7 @@
    "title": "Zuma's Revenge!"
   }
  ],
- "fetched": "2026-12-17",
+ "fetched": "2026-12-18",
  "pc": [
   {
    "free": false,
@@ -5122,6 +5127,11 @@
    "free": false,
    "id": "9NCJSXWZTP88",
    "title": "Starfield"
+  },
+  {
+   "free": false,
+   "id": "9N77PDNB7CWZ",
+   "title": "Starfield: Shattered Space"
   },
   {
    "free": true,
