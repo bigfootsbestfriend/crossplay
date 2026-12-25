@@ -2365,6 +2365,11 @@
    "first_seen": "2026-10-27",
    "hash": "37abd75a2552"
   },
+  "Stratum Protocol": {
+   "changed": "2026-12-25",
+   "first_seen": "2026-12-25",
+   "hash": "5cac81d37e6d"
+  },
   "Street Fighter 6": {
    "changed": "2026-10-11",
    "first_seen": "2026-10-09",
@@ -3012,11 +3017,6 @@
   }
  },
  "log": [
-  {
-   "date": "2026-10-10",
-   "title": "Dragon Ball: Sparking! Zero",
-   "what": "added"
-  },
   {
    "date": "2026-10-10",
    "title": "Dune: Awakening",
@@ -4510,6 +4510,11 @@
   {
    "date": "2026-10-27",
    "title": "XCOM 2",
+   "what": "added"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Stratum Protocol",
    "what": "added"
   }
  ]

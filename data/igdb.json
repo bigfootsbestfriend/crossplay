@@ -144231,6 +144231,155 @@
    }
   ]
  },
+ "Stratum Protocol": {
+  "cover": {
+   "id": 655004,
+   "image_id": "coe1ek"
+  },
+  "external_games": [
+   {
+    "external_game_source": 14,
+    "id": 3276531,
+    "uid": "1802635766"
+   }
+  ],
+  "game_modes": [
+   {
+    "id": 2,
+    "name": "Multiplayer"
+   },
+   {
+    "id": 5,
+    "name": "Massively Multiplayer Online (MMO)"
+   }
+  ],
+  "game_type": 0,
+  "genres": [
+   {
+    "id": 13,
+    "name": "Simulator"
+   },
+   {
+    "id": 15,
+    "name": "Strategy"
+   },
+   {
+    "id": 32,
+    "name": "Indie"
+   }
+  ],
+  "id": 438074,
+  "name": "Stratum Protocol",
+  "platforms": [
+   {
+    "abbreviation": "browser",
+    "id": 82,
+    "name": "Web browser"
+   },
+   {
+    "abbreviation": "Android",
+    "id": 34,
+    "name": "Android"
+   },
+   {
+    "abbreviation": "PC",
+    "id": 6,
+    "name": "PC (Microsoft Windows)"
+   },
+   {
+    "abbreviation": "Mac",
+    "id": 14,
+    "name": "Mac"
+   }
+  ],
+  "screenshots": [
+   {
+    "height": 2072,
+    "id": 2036747,
+    "image_id": "sc17nkb",
+    "width": 2048
+   },
+   {
+    "height": 880,
+    "id": 2036742,
+    "image_id": "sc17nk6",
+    "width": 1320
+   },
+   {
+    "height": 1368,
+    "id": 2036743,
+    "image_id": "sc17nk7",
+    "width": 1692
+   },
+   {
+    "height": 902,
+    "id": 2036744,
+    "image_id": "sc17nk8",
+    "width": 1904
+   },
+   {
+    "height": 1268,
+    "id": 2036745,
+    "image_id": "sc17nk9",
+    "width": 1888
+   },
+   {
+    "height": 1440,
+    "id": 2036746,
+    "image_id": "sc17nka",
+    "width": 2560
+   },
+   {
+    "height": 1412,
+    "id": 2036748,
+    "image_id": "sc17nkc",
+    "width": 1840
+   },
+   {
+    "height": 1554,
+    "id": 2036749,
+    "image_id": "sc17nkd",
+    "width": 2288
+   },
+   {
+    "height": 1718,
+    "id": 2036750,
+    "image_id": "sc17nke",
+    "width": 2288
+   },
+   {
+    "height": 1452,
+    "id": 2036751,
+    "image_id": "sc17nkf",
+    "width": 1708
+   }
+  ],
+  "slug": "stratum-protocol",
+  "themes": [
+   {
+    "id": 28,
+    "name": "Business"
+   }
+  ],
+  "url": "https://www.igdb.com/games/stratum-protocol",
+  "websites": [
+   {
+    "id": 1188006,
+    "type": 15,
+    "url": "https://stratumprotocol.itch.io/stratum-protocol"
+   },
+   {
+    "id": 1188008,
+    "type": 1,
+    "url": "https://sgame.to/"
+   },
+   {
+    "id": 1188007,
+    "type": 12,
+    "url": "https://play.google.com/store/apps/details?id=to.sgame"
+   }
+  ]
+ },
  "Street Fighter 6": {
   "collections": [
    {
