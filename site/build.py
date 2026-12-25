@@ -211,6 +211,7 @@ def load_games():
             "available": order(on | in_groups),
             "outside": order((on - in_groups_plus) & set(CURRENT)) if not w["discontinued"] else [],
             "cover": (ig.get("cover") or {}).get("image_id"),
+            "cover_url": w.get("cover_url"),
             "year": datetime.datetime.fromtimestamp(ig["first_release_date"], datetime.timezone.utc).year if ig.get("first_release_date") else None,
             "released": (datetime.datetime.fromtimestamp(ig["first_release_date"], datetime.timezone.utc).date()
                          if ig.get("first_release_date") else None),
@@ -538,6 +539,9 @@ def correction_link(title=None):
 def cover(g, size="t_cover_big", w=264, h=352, cls="cover"):
     if g["cover"]:
         return (f'<img class="{cls}" src="https://images.igdb.com/igdb/image/upload/{size}/{g["cover"]}.jpg" '
+                f'width="{w}" height="{h}" alt="{e(g["title"])} cover art" loading="lazy">')
+    if g.get("cover_url"):
+        return (f'<img class="{cls}" src="{e(url(g["cover_url"]))}" '
                 f'width="{w}" height="{h}" alt="{e(g["title"])} cover art" loading="lazy">')
     initials = "".join(w[0] for w in re.findall(r"[A-Za-z0-9]+", g["title"])[:2]).upper()
     return f'<div class="{cls} cover-blank" aria-hidden="true"><span>{e(initials)}</span></div>'
@@ -1019,6 +1023,8 @@ def game_page(g, games):
           "gamePlatform": [PLATFORMS[k][0] for k in g["available"]], "url": abs_url("/games/" + g["slug"] + "/")}
     if g["cover"]:
         vg["image"] = f"https://images.igdb.com/igdb/image/upload/t_cover_big/{g['cover']}.jpg"
+    elif g.get("cover_url"):
+        vg["image"] = abs_url(g["cover_url"])
     if g["genres"]:
         vg["genre"] = g["genres"]
     if g["developers"]:
