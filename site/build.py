@@ -314,13 +314,21 @@ def single_platform(g):
 
 
 def pc_note(g):
-    stores = sorted({s for gr in g["groups"] if "pc" in gr["platforms"] for s in gr["pc_stores"]})
-    if not stores:
+    cg = cross_groups(g)
+    cross_stores = sorted({s for gr in cg if "pc" in gr["platforms"] for s in gr["pc_stores"]})
+    other_stores = sorted({s for gr in g["groups"] if gr not in cg and "pc" in gr["platforms"] for s in gr["pc_stores"]} - set(cross_stores))
+    if not cross_stores and not other_stores:
         return ""
-    if not g["crossplay"] and len(stores) == 1:
+    if not g["crossplay"] and len(other_stores) == 1:
         return ""
     if single_platform(g):
+        stores = sorted(set(cross_stores) | set(other_stores))
         return f"On PC it's sold on {' and '.join(stores) if len(stores) < 3 else ', '.join(stores[:-1]) + ' and ' + stores[-1]}."
+    if cross_stores and other_stores:
+        cross_str = cross_stores[0] if len(cross_stores) == 1 else f"{', '.join(cross_stores[:-1])} and {cross_stores[-1]}"
+        other_str = other_stores[0] if len(other_stores) == 1 else f"{', '.join(other_stores[:-1])} and {other_stores[-1]}"
+        return f"On PC, crossplay covers the {cross_str} version; {other_str} is separate."
+    stores = cross_stores or other_stores
     if len(stores) == 1:
         return f"On PC, the crossplay version is the {stores[0]} one."
     return f"On PC, crossplay covers {', '.join(stores[:-1])} and {stores[-1]}."

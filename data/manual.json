@@ -8796,9 +8796,25 @@
     {
       "title": "Schedule I",
       "igdb_id": null,
-      "crossplay": false,
-      "audited": "2026-10-10",
+      "crossplay": true,
+      "crossprog": "partial",
+      "verdict": {
+        "kind": "split",
+        "word": "Partly",
+        "summary": "Schedule I supports crossplay within the Xbox ecosystem (Xbox Series X|S, Xbox Cloud Gaming and PC via the Xbox app), but Steam players are on a separate version and can't join Xbox or PC Game Pass sessions."
+      },
+      "audited": "2026-12-31",
       "groups": [
+        {
+          "platforms": {
+            "pc": "yes",
+            "xseries": "yes",
+            "xcloud": "yes"
+          },
+          "pc_stores": [
+            "Xbox app"
+          ]
+        },
         {
           "platforms": {
             "pc": "yes"
@@ -8809,20 +8825,21 @@
         }
       ],
       "notes": [
-        "Schedule I is only on PC (Steam, in Early Access since March 2025), so there's nothing to crossplay with yet. Its online co-op supports up to four players.",
-        "The developer has said consoles might come later if the game does well, but no PlayStation, Xbox or Switch version has been announced."
+        "Schedule I arrived on Xbox Series X|S, PC (Xbox app) and Xbox Cloud Gaming as a Game Preview title on December 10, 2026, included with Game Pass Ultimate, Game Pass Premium and PC Game Pass (or $19.99 USD on the Xbox Store).",
+        "The Xbox version supports Xbox Play Anywhere, Xbox cloud saves and online co-op for 2 to 4 players across Xbox Series X|S, Xbox Cloud Gaming and the Xbox app on Windows PC.",
+        "Steam (in Early Access since March 2025) is separate: there is no crossplay or cross-save transfer between Steam and the Xbox or PC Game Pass versions. To play together, everyone in the group needs to be on Steam or on the Xbox ecosystem."
       ],
       "sources": [
         {
-          "title": "Is Schedule I cross-platform? Crossplay guide 2026 (Explosion)",
-          "url": "https://www.explosion.com/game-guides/is-schedule-i-cross-platform-crossplay-guide-2026/"
+          "title": "Schedule I (Game Preview) on Xbox Store",
+          "url": "https://www.xbox.com/en-US/games/store/schedule-i-game-preview/9NJ383M4K6ZL"
         },
         {
           "title": "Schedule I on Steam",
           "url": "https://store.steampowered.com/app/3164500/"
         }
       ],
-      "checked": "2026-10-10"
+      "checked": "2026-12-31"
     },
     {
       "title": "Sea of Stars",
