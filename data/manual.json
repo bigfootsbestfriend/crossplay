@@ -3587,7 +3587,7 @@
         "ps5"
       ],
       "notes": [
-        "Version 1.0 came out on October 15, 2026 on Steam and PS5. Keen Games said in its launch FAQ that the game would not be cross-platform at launch, that it is working on cross-platform play, and that it has no estimate for when it will arrive.",
+        "Version 1.0 came out on October 15, 2026 on Steam and PS5 without live crossplay. As of December 2026, Keen Games is still working on cross-platform play with no release date yet (Adventure Sharing lets players download copies of worlds across platforms, but not play live together).",
         "PC worlds hold up to 16 players. On PS5, online co-op supports up to 8 players and needs PS Plus.",
         "An Xbox Series X|S version is planned for spring 2027. No crossplay with Xbox has been announced."
       ],
@@ -3609,8 +3609,8 @@
           "url": "https://www.gematsu.com/2026/06/enshrouded-launches-october-15-for-ps5-and-pc-in-spring-2027-for-xbox-series"
         }
       ],
-      "checked": "2026-10-26",
-      "audited": "2026-10-26"
+      "checked": "2026-12-31",
+      "audited": "2026-12-31"
     },
     {
       "title": "Enter the Gungeon",
@@ -5043,15 +5043,15 @@
       "title": "Grand Theft Auto VI",
       "igdb_id": null,
       "crossplay": false,
-      "audited": "2026-10-10",
+      "audited": "2026-12-31",
       "verdict": {
-        "kind": "ended",
-        "word": "Not announced",
-        "summary": "Grand Theft Auto VI comes out on November 19, 2026 for PS5 and Xbox Series X|S, and Rockstar hasn't said whether it will have crossplay."
+        "kind": "no",
+        "word": "No",
+        "summary": "Grand Theft Auto VI launched on November 19, 2026 for PS5 and Xbox Series X|S as a single-player game only, with no online multiplayer or crossplay at launch."
       },
       "notes": [
-        "Rockstar has confirmed PS5 (including PS5 Pro) and Xbox Series X|S for launch. There's no PC release date yet; Rockstar has usually brought its games to PC a year or more after consoles.",
-        "Rockstar hasn't announced crossplay, or any details of the online mode yet. GTA V never had crossplay between PlayStation, Xbox and PC, so don't count on it until Rockstar says otherwise. We'll update this page when it does."
+        "Grand Theft Auto VI launched on November 19, 2026 on PlayStation 5 and Xbox Series X|S strictly as a single-player experience. There is no online multiplayer mode or crossplay available at launch.",
+        "Rockstar has not announced a release date or crossplay details for an eventual online mode, and there is no PC version yet. We will update this page if Rockstar announces online crossplay."
       ],
       "sources": [
         {
@@ -5067,7 +5067,7 @@
           "url": "https://www.gamespot.com/articles/gta-6-pc-release-date-estimate-rumors-and-news/"
         }
       ],
-      "checked": "2026-10-10",
+      "checked": "2026-12-31",
       "separate": [
         "ps5",
         "xseries"
@@ -5726,7 +5726,7 @@
           "url": "https://www.ea.com/games/it-takes-two/about/friends-pass"
         }
       ],
-      "checked": "2026-10-19",
+      "checked": "2026-12-31",
       "groups": [
         {
           "platforms": {
@@ -5742,7 +5742,7 @@
       "separate": [
         "switch"
       ],
-      "audited": "2026-10-19",
+      "audited": "2026-12-31",
       "news": {
         "date": "2026-10-19",
         "text": "It Takes Two crossplay is live: PC, PS5, PS4, Xbox Series X|S, Xbox One and Switch 2 can all play together."
@@ -7641,11 +7641,14 @@
       "replaces": [
         "PEAK"
       ],
-      "crossplay": false,
+      "crossplay": true,
       "groups": [
         {
           "platforms": {
-            "pc": "yes"
+            "pc": "yes",
+            "ps5": "yes",
+            "xseries": "yes",
+            "switch2": "yes"
           },
           "pc_stores": [
             "Steam"
@@ -7653,25 +7656,22 @@
         }
       ],
       "notes": [
-        "Peak is only on PC through Steam (Steam Deck works too), and you play with Steam friends through invites rather than public matchmaking.",
-        "Console versions are in the works: Landfall and Aggro Crab say console players will play with the Steam community and with each other, but no platforms or date have been announced."
+        "Peak launched on PS5, Xbox Series X|S and Nintendo Switch 2 on October 22, 2026, with full crossplay alongside the PC (Steam) version for up to 4 players.",
+        "Lobbies are friends-only via room codes or invites (no public matchmaking), and there is no cross-progression or cross-save between Steam and consoles."
       ],
       "sources": [
         {
-          "title": "Does PEAK have crossplay? (Dexerto)",
-          "url": "https://www.dexerto.com/gaming/does-peak-have-crossplay-3218443/"
+          "title": "PEAK (video game) (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Peak_(video_game)"
         },
         {
-          "title": "Is PEAK available on consoles? (Destructoid)",
-          "url": "https://www.destructoid.com/is-peak-available-on-consoles/"
-        },
-        {
-          "title": "Does Peak have crossplay? (Insider Gaming)",
-          "url": "https://insider-gaming.com/does-peak-have-crossplay-cross-platform-status-explained/"
+          "title": "PEAK on Steam",
+          "url": "https://store.steampowered.com/app/3527290/PEAK/"
         }
       ],
-      "checked": "2026-10-10",
-      "audited": "2026-10-10"
+      "checked": "2026-12-31",
+      "audited": "2026-12-31",
+      "crossprog": "no"
     },
     {
       "title": "PGA Tour 2K25",
@@ -9968,75 +9968,51 @@
     {
       "title": "Terraria",
       "igdb_id": 1879,
-      "crossplay": false,
-      "audited": "2026-10-10",
+      "crossplay": true,
+      "audited": "2026-12-31",
       "crossprog": "no",
       "groups": [
         {
           "platforms": {
             "pc": "yes",
             "mac": "yes",
-            "linux": "yes"
-          },
-          "pc_stores": [
-            "Steam",
-            "GOG"
-          ]
-        },
-        {
-          "platforms": {
+            "linux": "yes",
             "ps4": "yes",
-            "ps5": "yes"
-          }
-        },
-        {
-          "platforms": {
+            "ps5": "yes",
             "xone": "yes",
-            "xseries": "yes"
-          }
-        },
-        {
-          "platforms": {
+            "xseries": "yes",
             "switch": "yes",
-            "switch2": "yes"
-          }
-        },
-        {
-          "platforms": {
+            "switch2": "yes",
             "ios": "yes",
             "android": "yes"
           }
         }
       ],
       "notes": [
-        "Crossplay between PC, consoles and mobile is coming but isn't out yet. On September 24, 2026, Re-Logic said Crossplay Phase One (part of update 1.4.6) is getting its finishing touches and should arrive in the near future, with a Phase Two to follow. Until then, each platform family plays separately.",
-        "Today, Windows, Mac and Linux players can join each other through Steam or by IP address (which is how GOG copies connect), and iOS and Android players can play together.",
-        "Consoles stay within their own family: PS5 runs the PS4 version, Xbox Series X|S runs the Xbox One version, and Switch 2 runs the Switch version. The PS3, Xbox 360 and PS Vita versions stopped getting updates in 2016, so they're stuck on an older version and can't join current games.",
-        "Mobile players can connect to a PC dedicated server, but the official Terraria wiki calls this likely unintentional, so don't count on it."
+        "Crossplay Phase One shipped on November 24, 2026 as part of update 1.4.6. Players on PC (Windows, Mac and Linux), consoles (PlayStation, Xbox and Switch/Switch 2) and mobile (iOS and Android) running 1.4.6 can play together over the same local network (LAN) or by connecting directly to a dedicated server IP.",
+        "Nintendo Switch cannot connect to privately hosted dedicated servers due to Nintendo policy, though Switch players can still join player-hosted worlds on other devices locally or directly. Online dedicated servers on PlayStation and Xbox still require PS Plus or Xbox Game Pass.",
+        "Re-Logic has scheduled Crossplay Phase Two for early 2027 to bring streamlined online matchmaking and friend-joining across platforms without manual IP setup. Older PS3, Xbox 360 and PS Vita versions stopped getting updates in 2016 and cannot join 1.4.6 sessions."
       ],
       "sources": [
-        {
-          "title": "Terraria State of the Game, September 2026 (Re-Logic)",
-          "url": "https://forums.terraria.org/index.php?threads/terraria-state-of-the-game-september-2026.151999/"
-        },
-        {
-          "title": "The long-awaited Terraria crossplay update is in the finishing-touches stage (PCGamesN)",
-          "url": "https://www.pcgamesn.com/terraria/crossplay-state-of-the-game-september-2026"
-        },
         {
           "title": "Multiplayer (Official Terraria Wiki)",
           "url": "https://terraria.wiki.gg/wiki/Multiplayer"
         },
         {
-          "title": "Terraria updates for PS3, Xbox 360 and Vita will end in September (TheSixthAxis)",
-          "url": "https://www.thesixthaxis.com/2016/07/27/terraria-updates-for-ps3-xbox-360-and-vita-will-end-in-september/"
+          "title": "Terraria State of the Game, September 2026 (Re-Logic)",
+          "url": "https://forums.terraria.org/index.php?threads/terraria-state-of-the-game-september-2026.151999/"
         },
         {
           "title": "Terraria on Nintendo Switch (Nintendo, Switch 2 compatible)",
           "url": "https://www.nintendo.com/us/store/products/terraria-switch/"
         }
       ],
-      "checked": "2026-10-10"
+      "checked": "2026-12-31",
+      "verdict": {
+        "kind": "split",
+        "word": "Partly",
+        "summary": "Terraria update 1.4.6 (Crossplay Phase One, November 24, 2026) connects PC, console and mobile players on the same local network or dedicated server IP. Seamless online matchmaking (Phase Two) is planned for early 2027."
+      }
     },
     {
       "title": "Tetris Effect: Connected",
@@ -10632,37 +10608,41 @@
     {
       "title": "Tom Clancy's The Division 2",
       "igdb_id": 90099,
-      "crossplay": false,
+      "crossplay": true,
       "groups": [
         {
           "platforms": {
+            "pc": "yes",
             "ps4": "yes",
-            "ps5": "yes"
-          }
-        },
-        {
-          "platforms": {
+            "ps5": "yes",
             "xone": "yes",
             "xseries": "yes"
-          }
-        },
-        {
-          "platforms": {
-            "pc": "yes"
-          }
+          },
+          "pc_stores": [
+            "Ubisoft Connect",
+            "Steam",
+            "Epic"
+          ]
         }
       ],
       "notes": [
-        "Crossplay is coming in November 2026 for the series' 10th anniversary: PC moves to new servers around November 10, and Xbox and PlayStation are due to join in mid-November. Until then, each platform plays separately."
+        "Full crossplay across PC, PlayStation (PS4 and PS5) and Xbox (Xbox One and Series X|S) went live on November 17, 2026, following Ubisoft's server migration.",
+        "Crossplay is enabled by default and can be toggled off under the Gameplay tab on the character selection screen (or via Xbox console settings).",
+        "Cross-progression is limited to PC stores (Ubisoft Connect, Steam and Epic) using the same Ubisoft account; saves do not transfer between consoles and PC or between PlayStation and Xbox."
       ],
       "sources": [
         {
           "title": "The Division 2 crossplay update will begin rolling out in November (KitGuru)",
           "url": "https://www.kitguru.net/desktop-pc/mustafa-mahmoud/the-division-2-crossplay-update-will-begin-rolling-out-in-november/"
+        },
+        {
+          "title": "Tom Clancy's The Division 2 (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Tom_Clancy%27s_The_Division_2"
         }
       ],
-      "checked": "2026-10-10",
-      "audited": "2026-10-10"
+      "checked": "2026-12-31",
+      "audited": "2026-12-31",
+      "crossprog": "partial"
     },
     {
       "title": "Totally Accurate Battle Simulator",
@@ -11444,6 +11424,8 @@
           "platforms": {
             "pc": "yes",
             "ps5": "yes",
+            "xseries": "yes",
+            "xcloud": "yes",
             "ios": "yes",
             "android": "yes"
           },
@@ -11454,7 +11436,8 @@
         }
       ],
       "notes": [
-        "The iOS and Android versions (December 2025) joined the PC and PS5 crossplay. Sign in with the same account on each platform to share progress."
+        "Where Winds Meet supports full crossplay and cross-progression across PC (Steam and Epic), PS5, Xbox Series X|S, Xbox Cloud Gaming, iOS and Android within the same server region.",
+        "Sign in and link the same account in the User Center before creating a new character on another platform to carry progress over cleanly."
       ],
       "sources": [
         {
@@ -11466,8 +11449,9 @@
           "url": "https://insider-gaming.com/where-winds-meet-crossplay-cross-progression/"
         }
       ],
-      "checked": "2026-10-10",
-      "audited": "2026-10-10"
+      "checked": "2026-12-31",
+      "audited": "2026-12-31",
+      "crossprog": "yes"
     },
     {
       "title": "Wizard101",
@@ -11932,26 +11916,30 @@
           "platforms": {
             "pc": "yes",
             "ps5": "yes",
+            "xseries": "yes",
+            "xcloud": "yes",
             "ios": "yes",
             "android": "yes"
           }
         }
       ],
       "notes": [
-        "Multiplayer is limited to a few modes, and you can turn crossplay off in the settings. Your HoYoverse account carries progress between platforms."
+        "Zenless Zone Zero supports crossplay across PC, PS5, Xbox Series X|S (launched June 6, 2025), Xbox Cloud Gaming, iOS and Android.",
+        "Multiplayer is limited to a few modes, and you can turn crossplay off in the settings. Linking your HoYoverse account carries progress between all platforms."
       ],
       "sources": [
         {
-          "title": "Zenless Zone Zero cross-platform crossplay (Dexerto)",
-          "url": "https://www.dexerto.com/gaming/zenless-zone-zero-cross-platform-crossplay-pc-playstation-ios-android-2812286/"
+          "title": "Zenless Zone Zero (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Zenless_Zone_Zero"
         },
         {
           "title": "Does Zenless Zone Zero feature cross-play and cross-progression? (Prima Games)",
           "url": "https://primagames.com/tips/does-zenless-zone-zero-feature-cross-play-and-cross-progression"
         }
       ],
-      "checked": "2026-10-10",
-      "audited": "2026-10-10"
+      "checked": "2026-12-31",
+      "audited": "2026-12-31",
+      "crossprog": "yes"
     }
   ]
 }
