@@ -1851,9 +1851,9 @@
    "hash": "87089d00212c"
   },
   "Peak": {
-   "changed": "2026-10-10",
+   "changed": "2027-01-01",
    "first_seen": "2026-10-10",
-   "hash": "cdc6acad5554"
+   "hash": "b86cc583e0ab"
   },
   "Phantasy Star Online (discontinued)": {
    "changed": "2026-10-09",
@@ -2131,9 +2131,9 @@
    "hash": "7b10427bde10"
   },
   "Schedule I": {
-   "changed": "2026-10-11",
+   "changed": "2027-01-01",
    "first_seen": "2026-10-11",
-   "hash": "cdc6acad5554"
+   "hash": "5bbd2fe9e38a"
   },
   "Sea of Stars": {
    "changed": "2026-10-12",
@@ -2481,9 +2481,9 @@
    "hash": "5607cb0926d4"
   },
   "Terraria": {
-   "changed": "2026-10-11",
+   "changed": "2027-01-01",
    "first_seen": "2026-10-09",
-   "hash": "04121ba5048c"
+   "hash": "8ab51b46c606"
   },
   "Tetris Effect": {
    "changed": "2026-10-09",
@@ -2596,9 +2596,9 @@
    "hash": "a62a1247e2a1"
   },
   "Tom Clancy's The Division 2": {
-   "changed": "2026-10-10",
+   "changed": "2027-01-01",
    "first_seen": "2026-10-10",
-   "hash": "803d9872ba99"
+   "hash": "e119e50bb00c"
   },
   "Tooth and Tail": {
    "changed": "2026-10-09",
@@ -2861,9 +2861,9 @@
    "hash": "6e6d4fcb5870"
   },
   "Where Winds Meet": {
-   "changed": "2026-10-10",
+   "changed": "2027-01-01",
    "first_seen": "2026-10-10",
-   "hash": "6bf9f75133a1"
+   "hash": "3d8322f2768c"
   },
   "Wildgate": {
    "changed": "2026-10-09",
@@ -2981,9 +2981,9 @@
    "hash": "80665fb07285"
   },
   "Zenless Zone Zero": {
-   "changed": "2026-10-10",
+   "changed": "2027-01-01",
    "first_seen": "2026-10-10",
-   "hash": "5cbbe8572004"
+   "hash": "1486835eb84b"
   },
   "Zombie Army 4: Dead War": {
    "changed": "2026-10-09",
@@ -3017,36 +3017,6 @@
   }
  },
  "log": [
-  {
-   "date": "2026-10-10",
-   "title": "Dune: Awakening",
-   "what": "added"
-  },
-  {
-   "date": "2026-10-10",
-   "title": "Dying Light: The Beast",
-   "what": "added"
-  },
-  {
-   "date": "2026-10-10",
-   "title": "EA Sports College Football 26",
-   "what": "added"
-  },
-  {
-   "date": "2026-10-10",
-   "title": "EA Sports College Football 27",
-   "what": "added"
-  },
-  {
-   "date": "2026-10-10",
-   "title": "EA Sports FC 24",
-   "what": "added"
-  },
-  {
-   "date": "2026-10-10",
-   "title": "EA Sports FC 25",
-   "what": "added"
-  },
   {
    "date": "2026-10-10",
    "title": "EA Sports FC 26",
@@ -4516,6 +4486,36 @@
    "date": "2026-12-25",
    "title": "Stratum Protocol",
    "what": "added"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Peak",
+   "what": "crossplay details changed"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Schedule I",
+   "what": "crossplay details changed"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Terraria",
+   "what": "crossplay details changed"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Tom Clancy's The Division 2",
+   "what": "crossplay details changed"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Where Winds Meet",
+   "what": "crossplay details changed"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Zenless Zone Zero",
+   "what": "crossplay details changed"
   }
  ]
 }

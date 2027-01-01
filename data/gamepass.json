@@ -102,11 +102,6 @@
   },
   {
    "free": false,
-   "id": "9NFZHXPSB473",
-   "title": "Arkheron (Game Preview)"
-  },
-  {
-   "free": false,
    "id": "C1LM235H6FZ1",
    "title": "Army of Two™"
   },
@@ -394,11 +389,6 @@
    "free": true,
    "id": "C3B1V55CDL0C",
    "title": "Brawlhalla"
-  },
-  {
-   "free": false,
-   "id": "9PPR10S4JNLV",
-   "title": "Brews & Bastards"
   },
   {
    "free": false,
@@ -1057,11 +1047,6 @@
   },
   {
    "free": false,
-   "id": "9P20JCF7BV93",
-   "title": "FINAL FANTASY"
-  },
-  {
-   "free": false,
    "id": "9P8S1MN4066K",
    "title": "FINAL FANTASY II"
   },
@@ -1407,11 +1392,6 @@
   },
   {
    "free": false,
-   "id": "9NBFGKQLMV33",
-   "title": "House Flipper"
-  },
-  {
-   "free": false,
    "id": "BSMZH25V6V46",
    "title": "Human Fall Flat"
   },
@@ -1544,11 +1524,6 @@
    "free": false,
    "id": "BWT2GPVWCH2F",
    "title": "Kingdom Two Crowns"
-  },
-  {
-   "free": false,
-   "id": "9P2S2QVRB97N",
-   "title": "Legend of Mana"
   },
   {
    "free": false,
@@ -1859,11 +1834,6 @@
    "free": false,
    "id": "9N732VFPMWKT",
    "title": "Ni no Kuni™ II: Revenant Kingdom - The Prince's Edition"
-  },
-  {
-   "free": false,
-   "id": "9PN0LC4CNLPT",
-   "title": "Nickelodeon All-Star Brawl 2"
   },
   {
    "free": false,
@@ -2837,11 +2807,6 @@
   },
   {
    "free": false,
-   "id": "9NHMR19TS1M0",
-   "title": "TRIALS of MANA"
-  },
-  {
-   "free": false,
    "id": "BPPR6D5C2GLF",
    "title": "Trials of the Blood Dragon"
   },
@@ -2924,11 +2889,6 @@
    "free": false,
    "id": "9NSM674QVLBS",
    "title": "Virtua Fighter 5 R.E.V.O. World Stage"
-  },
-  {
-   "free": false,
-   "id": "9NJ5WV40PD08",
-   "title": "Visions of Mana"
   },
   {
    "free": false,
@@ -3156,7 +3116,7 @@
    "title": "Zuma's Revenge!"
   }
  ],
- "fetched": "2026-12-31",
+ "fetched": "2027-01-01",
  "pc": [
   {
    "free": false,
@@ -3272,11 +3232,6 @@
    "free": false,
    "id": "9P686C1GJ91L",
    "title": "ARK: Ultimate Survivor Edition"
-  },
-  {
-   "free": false,
-   "id": "9NFZHXPSB473",
-   "title": "Arkheron (Game Preview)"
   },
   {
    "free": false,
@@ -3517,11 +3472,6 @@
    "free": true,
    "id": "C3B1V55CDL0C",
    "title": "Brawlhalla"
-  },
-  {
-   "free": false,
-   "id": "9PPR10S4JNLV",
-   "title": "Brews & Bastards"
   },
   {
    "free": false,
@@ -4000,11 +3950,6 @@
   },
   {
    "free": false,
-   "id": "9P20JCF7BV93",
-   "title": "FINAL FANTASY"
-  },
-  {
-   "free": false,
    "id": "9P8S1MN4066K",
    "title": "FINAL FANTASY II"
   },
@@ -4330,11 +4275,6 @@
   },
   {
    "free": false,
-   "id": "9NBFGKQLMV33",
-   "title": "House Flipper"
-  },
-  {
-   "free": false,
    "id": "BSMZH25V6V46",
    "title": "Human Fall Flat"
   },
@@ -4432,11 +4372,6 @@
    "free": true,
    "id": "9PB301R051CQ",
    "title": "League of Legends"
-  },
-  {
-   "free": false,
-   "id": "9P2S2QVRB97N",
-   "title": "Legend of Mana"
   },
   {
    "free": true,
@@ -4657,11 +4592,6 @@
    "free": false,
    "id": "9N732VFPMWKT",
    "title": "Ni no Kuni™ II: Revenant Kingdom - The Prince's Edition"
-  },
-  {
-   "free": false,
-   "id": "9PN0LC4CNLPT",
-   "title": "Nickelodeon All-Star Brawl 2"
   },
   {
    "free": false,
@@ -5489,11 +5419,6 @@
    "title": "Trials Fusion"
   },
   {
-   "free": false,
-   "id": "9NHMR19TS1M0",
-   "title": "TRIALS of MANA"
-  },
-  {
    "free": true,
    "id": "9N3F9256SF8K",
    "title": "Trials Rising"
@@ -5552,11 +5477,6 @@
    "free": false,
    "id": "9NSM674QVLBS",
    "title": "Virtua Fighter 5 R.E.V.O. World Stage"
-  },
-  {
-   "free": false,
-   "id": "9NJ5WV40PD08",
-   "title": "Visions of Mana"
   },
   {
    "free": false,
