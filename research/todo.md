@@ -1,6 +1,5 @@
 # Research notes
 Needs a better source before adding:
-- Tom Clancy's The Division 2: added as "no crossplay"; crossplay rolls out mid-November 2026. Update it after Nov 20.
 - Shadowverse: Worlds Beyond: account link PC/mobile confirmed; shared matchmaking not confirmed.
 - XDefiant: shut down June 2025 — skip.
 - RV There Yet?: Xbox/Game Pass-only crossplay at launch, full crossplay "planned"; PS5 later in 2026.
@@ -13,9 +12,6 @@ Needs a better source before adding:
 - **Wobbly Life**: mobile↔PC via Google Play Games confirmed; Xbox/PS/Switch crossplay unclear.
 - **Identity V**: PC + mobile only; no source on whether PC and mobile share servers.
 - **Risk of Rain 2**: re-check when the next console update ships (ends PS4↔PS5 / XB1↔Series play).
-- **It Takes Two**: confirm crossplay went live on Oct 15, 2026.
-- **Terraria**: update when Crossplay Phase One (1.4.6) ships.
-- **GTA VI**: update after Nov 19, 2026 launch.
 - **Minecraft**: native Switch 2 version due Oct 27, 2026.
 
 ## 2026-10-11 research batch
@@ -24,7 +20,7 @@ Needs a better source before adding:
 - Pummel Party: still no official statement.
 - BeamNG.drive: re-check when official online multiplayer ships.
 - Farm Together 2: Milkstone's Update #6 added cross-platform play with consoles (on by default); the platform list (PS5/Switch?) is unclear.
-- No Rest for the Wicked: 1.0 in October 2026 on PC + PS5 with full crossplay/cross-save (listed on /coming-soon/). Add a game page when 1.0 ships.
+- No Rest for the Wicked: 1.0 delayed to March 2027 on PC + PS5 with full crossplay/cross-save (listed on /coming-soon/). Add a game page when 1.0 ships.
 - Way of the Hunter 2: 1.0 Sep 29, 2026 on PC/PS5/Xbox Series; co-op live; no crossplay statement.
 - Go-Go Town!: Steam + Switch/Switch 2; reviews mention "cross-platform mixed play" but no official detail.
 - Age of Wonders 4: PC cross-store at launch, Xbox+MS Store, PS later; the Xbox Store lists cross-platform multiplayer; need Paradox's current statement.

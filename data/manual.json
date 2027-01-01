@@ -281,23 +281,23 @@
       ],
       "sources": [
         {
-          "title": "Among Us finally hits PlayStation and Xbox this December (Game Informer)",
-          "url": "https://www.gameinformer.com/2021/10/22/among-us-finally-hits-playstation-and-xbox-consoles-this-december"
+          "title": "Is Among Us crossplay? (Innersloth Help Center)",
+          "url": "https://innersloth.zendesk.com/hc/en-us/articles/9686864953108-Is-Among-Us-crossplay"
         },
         {
-          "title": "Among Us is out on Xbox and PlayStation with cross-play (PCGamesN)",
-          "url": "https://www.pcgamesn.com/among-us/console-cross-play-update"
+          "title": "Among Us on PlayStation: online cross-play with PC, mobile and other consoles",
+          "url": "https://www.playstation.com/en-us/games/among-us"
         },
         {
-          "title": "Among Us available on Nintendo Switch with cross-play (GameSpot)",
-          "url": "https://gamespot.com/articles/among-us-available-on-nintendo-switch-with-cross-play/1100-6485548/"
+          "title": "Among Us is out now on Xbox One, Xbox Series X|S, and with Xbox Game Pass (Xbox Wire)",
+          "url": "https://news.xbox.com/en-us/2021/12/14/among-us-is-out-now-on-xbox-one-xbox-series-xs-and-with-xbox-game-pass"
         },
         {
-          "title": "How crossplay works in Among Us (PC Gamer)",
-          "url": "https://pcgamer.com/among-us-crossplay-pc-and-mobile"
+          "title": "Among Us on Steam: cross-platform play between PC, console, Android and iOS",
+          "url": "https://store.steampowered.com/app/945360/Among_Us/"
         }
       ],
-      "checked": "2026-10-10"
+      "checked": "2027-01-01"
     },
     {
       "title": "Anno 1800",
@@ -4334,8 +4334,8 @@
       ],
       "sources": [
         {
-          "title": "How do I turn Fortnite crossplay on or off from my console? (Epic Games Support)",
-          "url": "https://www.epicgames.com/help/fortnite-battle-royale-c-202300000001636/gameplay-c-202300000001721/how-do-i-turn-fortnite-crossplay-on-or-off-from-my-console-a202300000013093?lang=en-US"
+          "title": "How do I turn Fortnite crossplay On or Off from my console? (Epic Games Support)",
+          "url": "https://www.epicgames.com/help/en-US/c-Category_Fortnite/c-Fortnite_Gameplay/how-do-i-turn-fortnite-crossplay-on-or-off-from-my-console-a000084813"
         },
         {
           "title": "What content is shared between my platforms in Fortnite? (Epic Games Support)",
@@ -4350,7 +4350,7 @@
           "url": "https://www.pocketgamer.com/fortnite/back-on-the-app-store-may-2026/"
         }
       ],
-      "checked": "2026-10-10",
+      "checked": "2027-01-01",
       "toggle": [
         "On PlayStation and Xbox you can turn crossplay off (Settings > Account and Privacy > Gameplay Privacy; on Xbox, also the console's cross-network setting).",
         "Switch, PC and mobile players can't turn it off."
@@ -6369,7 +6369,7 @@
           "url": "https://www.digitaltrends.com/gaming/is-minecraft-cross-platform/"
         }
       ],
-      "checked": "2026-10-29"
+      "checked": "2027-01-01"
     },
     {
       "title": "Minecraft Dungeons II",
@@ -8579,7 +8579,7 @@
       "sources": [
         {
           "title": "How do I play Rocket League with a friend on a different platform? (Epic Games Support)",
-          "url": "https://www.epicgames.com/help/en-US/rocket-league-c5719357623323/gameplay-c7262179951387/how-do-i-play-rocket-league-with-a-friend-on-a-different-platform-a5720138887195"
+          "url": "https://www.epicgames.com/help/c-202300000001622/c-202300000001682/how-do-i-play-rocket-league-with-a-friend-on-a-different-platform-a202300000010580"
         },
         {
           "title": "Cross-platform progression with free to play: a closer look (Rocket League)",
@@ -8590,7 +8590,7 @@
           "url": "https://www.thespike.gg/rocket-league/beginner-guides/is-rocket-league-cross-platform"
         }
       ],
-      "checked": "2026-10-10",
+      "checked": "2027-01-01",
       "progress": [
         "Link your PlayStation, Xbox, Switch and Steam accounts to one Epic account to share your inventory and progress.",
         "Competitive rank and Rocket Pass progress come from the platform you set as primary."
